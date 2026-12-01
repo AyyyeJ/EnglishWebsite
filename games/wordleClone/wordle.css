@@ -280,6 +280,24 @@
     }
 }
 
+@keyframes tile-bounce {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.tile.bounce {
+    animation: tile-bounce 0.1s ease-in-out;
+}
+
 /* =========================
    Invalid Guess Animation
 ========================= */

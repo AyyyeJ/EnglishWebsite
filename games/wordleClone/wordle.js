@@ -136,14 +136,13 @@ async function fetchWithProgress(url, label) {
 async function loadDictionary() {
 
     const dictionary = await fetchWithProgress(
-        "../../dictionary.json",
+        "../../dictionary_5_letters.json",
         "Loading dictionary"
     );
 
     vocabDictionary = new Set(
         Object.keys(dictionary)
             .map(word => word.trim().toLowerCase())
-            .filter(word => /^[a-z]{5}$/.test(word))
     );
 
     console.log(
@@ -338,6 +337,15 @@ function addLetter(letter) {
 
     updateBoard();
     message.textContent = "";
+
+    // Animate the newly filled tile
+    const tile = document.getElementById(
+        `tile-${currentRow}-${currentGuess.length - 1}`
+    );
+
+    tile.classList.remove("bounce");
+    void tile.offsetWidth;
+    tile.classList.add("bounce");
 }
 
 
