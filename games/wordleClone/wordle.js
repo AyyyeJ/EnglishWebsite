@@ -10,6 +10,7 @@ const loadingProgress = document.getElementById("loading-progress");
 const loadingPercent = document.getElementById("loading-percent");
 const loadingText = document.getElementById("loading-text");
 const TILE_DELAY = 100;
+const TILE_DELAY_CORRECT = 300;
 const FADE_DURATION = 350;
 const resultPopup = document.getElementById("result-popup");
 const resultIcon = document.getElementById("result-icon");
@@ -17,6 +18,10 @@ const resultTitle = document.getElementById("result-title");
 const resultMessage = document.getElementById("result-message");
 const resultWord = document.getElementById("result-word");
 const resultGuesses = document.getElementById("result-guesses");
+const helpButton = document.getElementById("help-button");
+const helpDialog = document.getElementById("help-dialog");
+const closeHelp = document.getElementById("close-help");
+const closeHelpBottom = document.getElementById("close-help-bottom");
 
 
 // =========================
@@ -35,7 +40,14 @@ let currentRow = 0;
 let gameOver = true;
 
 let isAnimating = false;
-
+let statistics = {
+    gamesPlayed: 0,
+    gamesWon: 0,
+    gamesLost: 0,
+    currentStreak: 0,
+    bestStreak: 0,
+    guessDistribution: [0, 0, 0, 0, 0, 0]
+};
 
 // =========================
 // HTML Elements
@@ -200,7 +212,7 @@ function getRandomWord() {
     ];
 
     // Uncomment for testing:
-    //console.log(randomWord);
+    console.log(randomWord);
 }
 
 
@@ -516,7 +528,12 @@ async function submitGuess() {
 
         // Wait before revealing the next tile
         if (col < WORD_LENGTH - 1) {
-            await sleep(TILE_DELAY);
+            if (currentGuess === randomWord) {
+                await sleep(TILE_DELAY_CORRECT);
+            }
+            else {
+                await sleep(TILE_DELAY);
+            }
         }
     }
 
@@ -561,7 +578,7 @@ async function endGame(won) {
     const guessesUsed = won
         ? currentRow + 1
         : MAX_GUESSES;
-
+        updateStatistics(won, guessesUsed);
     if (won) {
 
         resultIcon.textContent = "🎉";
@@ -616,13 +633,73 @@ function showMeaning() {
     meaning.textContent = definitions.join(" / ");
 }
 
+// =========================
+// Local storage
+// =========================
+function checkFirstVisit() {
 
+    const hasSeenHelp = localStorage.getItem("wordleHelpSeen");
+
+    if (hasSeenHelp === null) {
+        helpDialog.showModal();
+    }
+}
+
+function saveStatistics() {
+    localStorage.setItem(
+        "wordleStatistics",
+        JSON.stringify(statistics)
+    );
+}
+function loadStatistics() {
+
+    const savedStatistics =
+        localStorage.getItem("wordleStatistics");
+
+    if (savedStatistics !== null) {
+        statistics = {
+            ...statistics,
+            ...JSON.parse(savedStatistics)
+        };
+    }
+}
+
+function updateStatistics(won, guessesUsed) {
+
+    statistics.gamesPlayed++;
+
+    if (won) {
+
+        statistics.gamesWon++;
+        statistics.currentStreak++;
+
+        statistics.bestStreak = Math.max(
+            statistics.bestStreak,
+            statistics.currentStreak
+        );
+
+        statistics.guessDistribution[guessesUsed - 1]++;
+
+    } else {
+
+        statistics.gamesLost++;
+        statistics.currentStreak = 0;
+
+    }
+
+    saveStatistics();
+}
 // =========================
 // Event Listeners
 // =========================
+// Check if its the first time to see the page.
+helpDialog.addEventListener("close", () => {
+    localStorage.setItem("wordleHelpSeen", "true");
+});
 
 // Physical keyboard
 document.addEventListener("keydown", event => {
+    if (helpDialog.open) return;
 
     if (gameOver || isAnimating || resultPopup.open) return;
 
@@ -644,6 +721,18 @@ resultPopup.addEventListener("cancel", event => {
 // Restart button
 restartButton.addEventListener("click", startGame);
 
+// Help button
+helpButton.addEventListener("click", () => {
+    helpDialog.showModal();
+});
+
+closeHelp.addEventListener("click", () => {
+    helpDialog.close();
+});
+
+closeHelpBottom.addEventListener("click", () => {
+    helpDialog.close();
+});
 
 // =========================
 // Initialization
@@ -651,8 +740,12 @@ restartButton.addEventListener("click", startGame);
 
 async function initializeGame() {
     try {
+        loadStatistics();
+
         await loadDictionary();
         await loadVocabulary();
+
+        checkFirstVisit();
 
     } catch (error) {
         message.textContent = "Could not load game files.";

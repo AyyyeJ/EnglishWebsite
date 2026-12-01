@@ -28,7 +28,7 @@
     </nav>
 
     <main class="wordle-game">
-
+        <button id="help-button" aria-label="How to play">?</button>
         <h1>Guess the Word!</h1>
         <p>Can you guess the five-letter word?</p>
 
@@ -101,7 +101,62 @@
         </div>
 
     </dialog>
+    <dialog id="help-dialog">
 
+        <button id="close-help" aria-label="Close instructions">×</button>
+
+        <h2>How to Play -- 遊び方</h2>
+
+        <div class="instruction-text">
+            <p>Guess the five-letter word in six tries!</p>
+            <p class="japanese">6回以内に5文字の英単語を当てよう!</p>
+        </div>
+
+        <div class="instruction-text">
+            <p>The colors will change after each guess.</p>
+            <p class="japanese">予想するたびに、色が変わります。</p>
+        </div>
+        <div class="example-row">
+            <span class="example-tile correct">A</span>
+            <span class="example-tile">P</span>
+            <span class="example-tile">P</span>
+            <span class="example-tile">L</span>
+            <span class="example-tile">E</span>
+        </div>
+        <div class="instruction-text">
+        <p>A is correct and in the right place.</p>
+        <p class="japanese">「A」は正しく、適切な位置にあります。</p>
+        </div>
+        
+        <div class="example-row">
+            <span class="example-tile">T</span>
+            <span class="example-tile present">R</span>
+            <span class="example-tile">A</span>
+            <span class="example-tile">I</span>
+            <span class="example-tile">N</span>
+        </div>
+        
+        <div class="instruction-text">
+        <p>R is correct, but in the wrong place.</p>
+        <p class="japanese"> 「R」は合っていますが、位置が違います。</p>
+        </div>
+        <div class="example-row">
+            <span class="example-tile">M</span>
+            <span class="example-tile">U</span>
+            <span class="example-tile absent">S</span>
+            <span class="example-tile">I</span>
+            <span class="example-tile">C</span>
+        </div>
+
+        <div class="instruction-text">
+        <p>S is not in the word.</p>    
+        <p class="japanese">「S」は間違いだ。</p>
+        </div>
+        <p>Good luck!</p>
+
+        <button id="close-help-bottom">Let's Play!</button>
+
+    </dialog>
 
 </body>
 

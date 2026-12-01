@@ -20,7 +20,7 @@
     margin: 10px auto;
     padding: 10px;
     text-align: center;
-
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -448,6 +448,107 @@
         opacity: 1;
         transform: translateY(0) scale(1);
     }
+}
+
+/* Help button */
+#help-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    min-height: 35px;
+    aspect-ratio: 1 / 1;
+    flex-shrink: 0;
+
+    padding: 0;
+    border: 2px solid var(--navigation-color);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--navigation-color);
+    font-size: 1.25rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Instructions popup */
+#help-dialog {
+    width: 90%;
+    max-width: 450px;
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color: var(--background-color);
+    color: black;
+    text-align: left;
+}
+
+#help-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#close-help {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border: none;
+    background-color: transparent;
+    font-size: 1.5rem;
+}
+.instruction-text {
+    margin-bottom: 20px;
+}
+
+.instruction-text p {
+    margin: 0;
+}
+
+.instruction-text .japanese {
+    margin-top: 3px;
+    font-size: 0.85em;
+
+}
+/* Instruction example tiles */
+.example-row {
+    display: flex;
+    gap: 5px;
+}
+
+.example-tile {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #AAAAAA;
+    border-radius: 3px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.example-tile.correct {
+    background-color: #6AAA64;
+    color: white;
+}
+
+.example-tile.present {
+    background-color: #C9B458;
+    color: white;
+}
+
+.example-tile.absent {
+    background-color: #787C7E;
+    color: white;
 }
 
 /* =========================
