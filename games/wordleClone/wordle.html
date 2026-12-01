@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guess the Word | English Emporium</title>
+
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="wordle.css">
+    <link rel="icon" href="images/favicon.jpg">
+    <!-- Google Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+
+    <script type="module" src="wordle.js"></script>
+</head>
+
+<body>
+
+    <nav>
+        <a href="../../index.html" class="nav-btn">Home</a>
+        <a href="../../index.html" class="nav-btn">Daily Games WIP</a>
+        <a href="../../index.html" class="nav-btn">Classroom Games WIP</a>
+        <a href="../../index.html" class="nav-btn">Wow! WIP</a>
+    </nav>
+
+    <main class="wordle-game">
+
+        <h1>Guess the Word!</h1>
+        <p>Can you guess the five-letter word?</p>
+
+        <!-- Game Board -->
+        <div id="wordle-board"></div>
+
+        <!-- Game Messages -->
+        <p id="game-message" aria-live="polite">Loading...</p>
+
+        <!-- Japanese Meaning -->
+        <p id="word-meaning"></p>
+
+        <!-- On-screen Keyboard -->
+        <div id="keyboard"></div>
+
+        <!-- Restart Button -->
+        <button id="restart-button">Play Again</button>
+
+    </main>
+
+</body>
+
+</html>
