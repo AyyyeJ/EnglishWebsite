@@ -17,16 +17,23 @@
 
 .wordle-game {
     max-width: 550px;
-    margin: 20px auto;
-    padding: 15px;
+    margin: 10px auto;
+    padding: 10px;
     text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .wordle-game h1 {
     text-decoration: none;
-    margin-bottom: 5px;
+    margin: 10px 0 5px;
 }
 
+.wordle-game>p {
+    margin: 5px 0;
+}
 
 /* =========================
    Game Board
@@ -34,12 +41,16 @@
 
 #wordle-board {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-auto-rows: auto;
     gap: 5px;
 
     width: 100%;
-    max-width: 310px;
-    margin: 20px auto;
+    height: auto;
+    max-width: clamp(180px, 38dvh, 310px);
+    margin: 10px auto;
+
+    container-type: inline-size;
 }
 
 .tile {
@@ -52,12 +63,21 @@
     background-color: var(--empty-color);
     border: 2px solid #B5B5B5;
     border-radius: 5px;
+    transition:
+        background-color 0.35s ease,
+        border-color 0.35s ease,
+        color 0.35s ease;
 
-    font-size: clamp(1.5rem, 5vw, 2rem);
+    font-size: 10cqw;
+    line-height: 1;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
     font-weight: bold;
     text-transform: uppercase;
 
     user-select: none;
+
 }
 
 .tile.filled {
@@ -72,7 +92,7 @@
 #keyboard {
     width: 100%;
     max-width: 500px;
-    margin: 20px auto;
+    margin: 10px auto;
 }
 
 .keyboard-row {
@@ -86,7 +106,7 @@
     flex: 1;
     min-width: 0;
     max-width: 45px;
-    height: 48px;
+    height: clamp(32px, 5.5dvh, 48px);
     padding: 0;
 
     border: none;
@@ -94,6 +114,9 @@
 
     background-color: var(--keyboard-color);
     color: black;
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease;
 
     font-family: inherit;
     font-size: clamp(0.75rem, 3vw, 1rem);
@@ -102,6 +125,7 @@
     cursor: pointer;
     touch-action: manipulation;
     user-select: none;
+
 }
 
 .key.wide {
@@ -147,7 +171,12 @@
 
 #game-message {
     min-height: 24px;
+    margin: 5px auto;
+    padding: 0;
+
     font-weight: bold;
+    text-align: center;
+    line-height: 1.5;
 }
 
 #word-meaning {
@@ -172,6 +201,236 @@
     filter: brightness(0.95);
 }
 
+/* =========================
+   Loading Animation
+========================= */
+
+#loading-screen {
+    margin: 20px auto;
+}
+
+.loading-dots {
+    display: inline-block;
+    width: 20px;
+    text-align: left;
+}
+
+.loading-dots::after {
+    content: ".";
+    animation: loadingDots 1.5s infinite;
+}
+
+@keyframes loadingDots {
+    0% {
+        content: ".";
+    }
+
+    25% {
+        content: "..";
+    }
+
+    50% {
+        content: "...";
+    }
+
+    75% {
+        content: "..";
+    }
+}
+
+.loading-bar {
+    width: 80%;
+    max-width: 300px;
+    height: 10px;
+    margin: 10px auto;
+
+    background-color: #D3D6DA;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.loading-progress {
+    width: 0%;
+    height: 100%;
+
+    background-color: var(--navigation-color, #6F6289);
+    border-radius: 10px;
+
+    transition: width 0.2s ease;
+}
+
+#loading-percent {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.loading-progress.indeterminate {
+    width: 35%;
+    animation: loadingBar 1.5s ease-in-out infinite;
+}
+
+@keyframes loadingBar {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(300%);
+    }
+}
+
+/* =========================
+   Invalid Guess Animation
+========================= */
+
+.tile.shake {
+    animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20%,
+    60% {
+        transform: translateX(-6px);
+    }
+
+    40%,
+    80% {
+        transform: translateX(6px);
+    }
+}
+
+/* =========================
+   End Game Popup
+========================= */
+
+#result-popup {
+    width: 90%;
+    max-width: 380px;
+    max-height: 90vh;
+
+    padding: 25px;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: var(--background-color, #E6E1F0);
+    color: black;
+
+    text-align: center;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+#result-popup[open] {
+    animation: popupAppear 0.3s ease-out;
+}
+
+
+/* Darkened Background */
+
+#result-popup::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+
+/* Popup Content */
+
+.result-content h1,
+.result-content h2,
+.result-content h3 {
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+#result-icon {
+    font-size: 3rem;
+}
+
+#result-title {
+    color: var(--navigation-color, #6F6289);
+    font-size: 1.8rem;
+}
+
+.result-label {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+#result-word {
+    font-size: 2.5rem;
+    letter-spacing: 5px;
+    margin: 5px 0;
+}
+
+#word-meaning {
+    margin: 10px 0;
+}
+
+.result-content hr {
+    border: none;
+    border-top: 1px solid #B5B5B5;
+    margin: 20px 0;
+}
+
+
+/* Statistics */
+
+.result-stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.stat-box {
+    background-color: var(--card-color, #B3CEE5);
+    padding: 10px 25px;
+    border-radius: 10px;
+}
+
+.stat-box h2 {
+    font-size: 2rem;
+    color: black;
+}
+
+.stat-box p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+
+/* Play Again Button */
+
+#result-popup #restart-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+/* Popup Animation */
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
 
 /* =========================
    Mobile Support
@@ -194,5 +453,44 @@
 
     .keyboard-row {
         gap: 3px;
+    }
+
+}
+
+/* =========================
+   Short Window Support
+========================= */
+
+@media (max-height: 800px) {
+
+    .wordle-game {
+        margin: 5px auto;
+        padding: 5px;
+    }
+
+    .wordle-game h1 {
+        font-size: 1.6rem;
+        margin: 5px 0;
+    }
+
+    .wordle-game>p {
+        font-size: 0.9rem;
+    }
+
+    #wordle-board {
+        margin: 5px auto;
+    }
+
+    #keyboard {
+        margin: 5px auto;
+    }
+
+    .key {
+        height: 35px;
+    }
+
+    #game-message {
+        font-size: 0.9rem;
+        margin: 5px auto;
     }
 }

@@ -5,6 +5,18 @@
 
 const WORD_LENGTH = 5;
 const MAX_GUESSES = 6;
+const loadingScreen = document.getElementById("loading-screen");
+const loadingProgress = document.getElementById("loading-progress");
+const loadingPercent = document.getElementById("loading-percent");
+const loadingText = document.getElementById("loading-text");
+const TILE_DELAY = 100;
+const FADE_DURATION = 350;
+const resultPopup = document.getElementById("result-popup");
+const resultIcon = document.getElementById("result-icon");
+const resultTitle = document.getElementById("result-title");
+const resultMessage = document.getElementById("result-message");
+const resultWord = document.getElementById("result-word");
+const resultGuesses = document.getElementById("result-guesses");
 
 
 // =========================
@@ -22,6 +34,8 @@ let currentGuess = "";
 let currentRow = 0;
 let gameOver = true;
 
+let isAnimating = false;
+
 
 // =========================
 // HTML Elements
@@ -37,59 +51,135 @@ const restartButton = document.getElementById("restart-button");
 // =========================
 // Load Vocabulary
 // =========================
-async function loadDictionary() {
-    const response = await fetch("../../dictionary.json");
+
+// =========================
+// Load JSON with Progress
+// =========================
+
+async function fetchWithProgress(url, label) {
+
+    loadingText.textContent = label;
+    loadingProgress.style.width = "0%";
+    loadingPercent.textContent = "0%";
+
+    const response = await fetch(url);
 
     if (!response.ok) {
-        throw new Error("Could not load dictionary.");
+        throw new Error(`Could not load ${url}`);
     }
 
-    const dictionary = await response.json();
-    ///Checks size of total dictionary///
-    /*allVocabDictionary = new Set(
-        Object.keys(dictionary)
-            .map(word => word.trim().toLowerCase())
+    // Get the total file size in bytes
+    const totalBytes = Number(
+        response.headers.get("Content-Length")
     );
-    console.log("Dictionary Size:", allVocabDictionary.size, "words");
-    */
+
+    // Compressed responses may report a different size
+    // from the decoded data received by JavaScript.
+    const encoding = response.headers.get("Content-Encoding");
+
+    const canTrackProgress =
+        totalBytes > 0 &&
+        (!encoding || encoding === "identity");
+
+    // Fallback if the file size is unavailable
+    if (!canTrackProgress || !response.body) {
+
+        loadingProgress.classList.add("indeterminate");
+        loadingPercent.textContent = "";
+
+        try {
+            return await response.json();
+
+        } finally {
+            loadingProgress.classList.remove("indeterminate");
+        }
+    }
+
+    const reader = response.body.getReader();
+
+    let receivedBytes = 0;
+    const chunks = [];
+
+    // Download the file in chunks
+    while (true) {
+
+        const { done, value } = await reader.read();
+
+        if (done) break;
+
+        chunks.push(value);
+        receivedBytes += value.length;
+
+        // Calculate loading percentage
+        const percent = Math.min(
+            100,
+            Math.round((receivedBytes / totalBytes) * 100)
+        );
+
+        loadingProgress.style.width = `${percent}%`;
+        loadingPercent.textContent = `${percent}%`;
+    }
+
+    // Download finished
+    loadingProgress.style.width = "100%";
+    loadingPercent.textContent = "100%";
+
+    loadingText.textContent = "Processing dictionary";
+
+    // Combine the downloaded chunks and parse the JSON
+    const blob = new Blob(chunks);
+    const text = await blob.text();
+
+    return JSON.parse(text);
+}
+
+async function loadDictionary() {
+
+    const dictionary = await fetchWithProgress(
+        "../../dictionary.json",
+        "Loading dictionary"
+    );
+
     vocabDictionary = new Set(
         Object.keys(dictionary)
             .map(word => word.trim().toLowerCase())
             .filter(word => /^[a-z]{5}$/.test(word))
     );
 
-    //console.log("Dictionary loaded:", vocabDictionary.size, "words");
+    console.log(
+        "Dictionary loaded:",
+        vocabDictionary.size,
+        "words"
+    );
 }
+
 async function loadVocabulary() {
 
-    try {
-        const response = await fetch("../../vista1_words.json");
+    vocabulary = await fetchWithProgress(
+        "../../vista1_words.json",
+        "Loading vocabulary"
+    );
 
-        if (!response.ok) {
-            throw new Error("Could not load vocabulary.");
-        }
+    wordleWords = [...new Set(
+        vocabulary
+            .map(word => word.english.trim().toLowerCase())
+            .filter(word => /^[a-z]{5}$/.test(word))
+    )];
 
-        vocabulary = await response.json();
-
-        // Get unique five-letter English words
-        wordleWords = [...new Set(
-            vocabulary
-                .map(word => word.english.trim().toLowerCase())
-                .filter(word => /^[a-z]{5}$/.test(word))
-        )];
-
-        if (wordleWords.length === 0) {
-            throw new Error("No five-letter words found.");
-        }
-
-        startGame();
-
-    } catch (error) {
-        message.textContent = "Could not load the word list.";
-        console.error(error);
+    if (wordleWords.length === 0) {
+        throw new Error("No five-letter words found.");
     }
+
+    startGame();
 }
 
+// =========================
+// Animation Delay
+// =========================
+
+function sleep(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+}
 
 // =========================
 // Select Random Word
@@ -196,13 +286,19 @@ function createKeyboard() {
 
 function startGame() {
 
-    if (wordleWords.length === 0) return;
+    if (wordleWords.length === 0 || isAnimating) return;
+
+    // Close the results popup
+    if (resultPopup.open) {
+        resultPopup.close();
+    }
 
     currentGuess = "";
     currentRow = 0;
     gameOver = false;
+    isAnimating = false;
 
-    message.textContent = "Guess the word!";
+    message.textContent = "";
     meaning.textContent = "";
 
     getRandomWord();
@@ -210,14 +306,13 @@ function startGame() {
     createKeyboard();
 }
 
-
 // =========================
 // Handle Keyboard Input
 // =========================
 
 function handleKey(key) {
 
-    if (gameOver) return;
+    if (gameOver || isAnimating) return;
 
     if (key === "Enter") {
         submitGuess();
@@ -278,6 +373,26 @@ function updateBoard() {
     }
 }
 
+// =========================
+// Shake Current Row
+// =========================
+
+function shakeRow() {
+
+    for (let col = 0; col < WORD_LENGTH; col++) {
+
+        const tile = document.getElementById(
+            `tile-${currentRow}-${col}`
+        );
+
+        tile.classList.remove("shake");
+
+        // Allow the animation to restart
+        void tile.offsetWidth;
+
+        tile.classList.add("shake");
+    }
+}
 
 // =========================
 // Check Guess
@@ -351,39 +466,56 @@ function updateKeyboard(letter, result) {
 // Submit Guess
 // =========================
 
-function submitGuess() {
+async function submitGuess() {
 
-    // Make sure the guess has five letters
+    if (gameOver || isAnimating) return;
+
+    // Check word length
     if (currentGuess.length !== WORD_LENGTH) {
 
         message.textContent = "Enter five letters!";
+        shakeRow();
         return;
     }
 
-    // Optional dictionary validation:
-    //
+    // Check dictionary
     if (
         !vocabDictionary.has(currentGuess) &&
         !wordleWords.includes(currentGuess)
     ) {
         message.textContent = "Word not in dictionary!";
+        shakeRow();
         return;
     }
 
+    // Disable input during animation
+    isAnimating = true;
+    message.textContent = "";
+
     const results = checkGuess(currentGuess);
 
-    // Apply colors to tiles and keyboard
+    // Reveal each tile individually
     for (let col = 0; col < WORD_LENGTH; col++) {
 
         const tile = document.getElementById(
             `tile-${currentRow}-${col}`
         );
 
-        tile.classList.remove("filled");
+        tile.classList.remove("filled", "shake");
         tile.classList.add(results[col]);
 
         updateKeyboard(currentGuess[col], results[col]);
+
+        // Wait before revealing the next tile
+        if (col < WORD_LENGTH - 1) {
+            await sleep(TILE_DELAY);
+        }
     }
+
+    // Wait for the final tile to finish fading
+    await sleep(FADE_DURATION);
+
+    isAnimating = false;
 
     // Check if the player won
     if (currentGuess === randomWord) {
@@ -396,7 +528,7 @@ function submitGuess() {
     currentRow++;
     currentGuess = "";
 
-    // Check if the player ran out of guesses
+    // Check if the player lost
     if (currentRow >= MAX_GUESSES) {
 
         endGame(false);
@@ -408,26 +540,52 @@ function submitGuess() {
 }
 
 
+
+
 // =========================
 // End Game
 // =========================
 
-function endGame(won) {
+async function endGame(won) {
 
     gameOver = true;
 
+    const guessesUsed = won
+        ? currentRow + 1
+        : MAX_GUESSES;
+
     if (won) {
 
-        message.textContent =
-            `Great job! You got it in ${currentRow + 1} guesses!`;
+        resultIcon.textContent = "🎉";
+        resultTitle.textContent = "Great job!";
+        resultMessage.textContent = "You guessed the word!";
+
+        message.textContent = "Great job!";
 
     } else {
 
-        message.textContent =
-            `The word was ${randomWord.toUpperCase()}!`;
+        resultIcon.textContent = "💪";
+        resultTitle.textContent = "Nice try!";
+        resultMessage.textContent = "Try again next time!";
+
+        message.textContent = "Game over!";
     }
 
+    // Display answer
+    resultWord.textContent = randomWord.toUpperCase();
+
+    // Display number of guesses
+    resultGuesses.textContent =
+        `${guessesUsed}/${MAX_GUESSES}`;
+
+    // Display Japanese translation
     showMeaning();
+
+    // Give the player time to see the final row
+    await sleep(500);
+
+    // Open the popup
+    resultPopup.showModal();
 }
 
 
@@ -447,8 +605,7 @@ function showMeaning() {
         )
     )];
 
-    meaning.textContent =
-        `${randomWord.toUpperCase()}：${definitions.join(" / ")}`;
+    meaning.textContent = definitions.join(" / ");
 }
 
 
@@ -458,6 +615,8 @@ function showMeaning() {
 
 // Physical keyboard
 document.addEventListener("keydown", event => {
+
+    if (gameOver || isAnimating || resultPopup.open) return;
 
     if (event.ctrlKey || event.metaKey || event.altKey) return;
 
@@ -470,7 +629,9 @@ document.addEventListener("keydown", event => {
         handleKey(event.key);
     }
 });
-
+resultPopup.addEventListener("cancel", event => {
+    event.preventDefault();
+});
 
 // Restart button
 restartButton.addEventListener("click", startGame);
@@ -484,9 +645,13 @@ async function initializeGame() {
     try {
         await loadDictionary();
         await loadVocabulary();
+
     } catch (error) {
         message.textContent = "Could not load game files.";
         console.error(error);
+
+    } finally {
+        loadingScreen.hidden = true;
     }
 }
 

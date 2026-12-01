@@ -35,19 +35,73 @@
         <!-- Game Board -->
         <div id="wordle-board"></div>
 
-        <!-- Game Messages -->
-        <p id="game-message" aria-live="polite">Loading...</p>
+        <!-- Loading Animation -->
+        <div id="loading-screen">
 
-        <!-- Japanese Meaning -->
-        <p id="word-meaning"></p>
+            <p>
+                <span id="loading-text">Loading dictionary</span>
+                <span class="loading-dots"></span>
+            </p>
+
+            <div class="loading-bar">
+                <div class="loading-progress" id="loading-progress"></div>
+            </div>
+
+            <p id="loading-percent">0%</p>
+
+        </div>
+
+        <!-- Game Messages -->
+        <p id="game-message" aria-live="polite"></p>
 
         <!-- On-screen Keyboard -->
         <div id="keyboard"></div>
 
-        <!-- Restart Button -->
-        <button id="restart-button">Play Again</button>
 
     </main>
+
+    <!-- End Game Popup -->
+    <dialog id="result-popup">
+
+        <div class="result-content">
+
+            <h1 id="result-icon">🎉</h1>
+
+            <h2 id="result-title">Great job!</h2>
+
+            <p id="result-message"></p>
+
+            <hr>
+
+            <p class="result-label">The answer was:</p>
+
+            <h1 id="result-word"></h1>
+
+            <p id="word-meaning"></p>
+
+            <hr>
+
+            <!-- Player Statistics -->
+            <h3>Your Results</h3>
+
+            <div class="result-stats">
+
+                <div class="stat-box">
+                    <h2 id="result-guesses">0/6</h2>
+                    <p>Guesses used</p>
+                </div>
+
+            </div>
+
+            <!-- Restart Button -->
+            <button id="restart-button">
+                Play Again
+            </button>
+
+        </div>
+
+    </dialog>
+
 
 </body>
 
