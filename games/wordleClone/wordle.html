@@ -28,9 +28,13 @@
     </nav>
 
     <main class="wordle-game">
+        <button id="stats-button" aria-label="Statistics">≡</button>
         <button id="help-button" aria-label="How to play">?</button>
         <h1>Guess the Word!</h1>
+        <h4 id="mode-description">Daily Challenge</h4>
         <p>Can you guess the five-letter word?</p>
+
+
 
         <!-- Game Board -->
         <div id="wordle-board"></div>
@@ -81,22 +85,46 @@
 
             <hr>
 
+
             <!-- Player Statistics -->
-            <h3>Your Results</h3>
+            <h3>Your Statistics</h3>
 
-            <div class="result-stats">
+            <div class="stats-summary">
 
-                <div class="stat-box">
-                    <h2 id="result-guesses">0/6</h2>
-                    <p>Guesses used</p>
+                <div class="stat-item">
+                    <h2 id="result-stats-played">0</h2>
+                    <p>Played</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 id="result-stats-win-rate">0%</h2>
+                    <p>Win Rate</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 id="result-stats-streak">0</h2>
+                    <p>Streak</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 id="result-stats-best-streak">0</h2>
+                    <p>Best Streak</p>
                 </div>
 
             </div>
 
-            <!-- Restart Button -->
-            <button id="restart-button">
-                Play Again
-            </button>
+            <hr>
+
+            <h3>Guess Distribution</h3>
+
+            <div id="result-guess-distribution"></div>
+
+        </div>
+
+        <!-- Restart Button -->
+        <button id="restart-button">
+            Play Again
+        </button>
 
         </div>
 
@@ -124,10 +152,10 @@
             <span class="example-tile">E</span>
         </div>
         <div class="instruction-text">
-        <p>A is correct and in the right place.</p>
-        <p class="japanese">「A」は正しく、適切な位置にあります。</p>
+            <p>A is correct and in the right place.</p>
+            <p class="japanese">「A」は正しく、適切な位置にあります。</p>
         </div>
-        
+
         <div class="example-row">
             <span class="example-tile">T</span>
             <span class="example-tile present">R</span>
@@ -135,10 +163,10 @@
             <span class="example-tile">I</span>
             <span class="example-tile">N</span>
         </div>
-        
+
         <div class="instruction-text">
-        <p>R is correct, but in the wrong place.</p>
-        <p class="japanese"> 「R」は合っていますが、位置が違います。</p>
+            <p>R is correct, but in the wrong place.</p>
+            <p class="japanese"> 「R」は合っていますが、位置が違います。</p>
         </div>
         <div class="example-row">
             <span class="example-tile">M</span>
@@ -149,12 +177,69 @@
         </div>
 
         <div class="instruction-text">
-        <p>S is not in the word.</p>    
-        <p class="japanese">「S」は間違いだ。</p>
+            <p>S is not in the word.</p>
+            <p class="japanese">「S」は間違いだ。</p>
         </div>
         <p>Good luck!</p>
 
         <button id="close-help-bottom">Let's Play!</button>
+
+    </dialog>
+    <!-- Statistics Popup -->
+    <dialog id="stats-dialog">
+
+        <button id="close-stats" aria-label="Close statistics">×</button>
+
+        <h2>Your Statistics</h2>
+        <div class="stats-mode-selector">
+
+            <button id="stats-daily-button" class="stats-mode-button" type="button">
+                Daily Challenge
+            </button>
+
+            <button id="stats-unlimited-button" class="stats-mode-button" type="button">
+                Unlimited
+            </button>
+
+        </div>
+        <!-- Overall Statistics -->
+        <div class="stats-summary">
+
+            <div class="stat-item">
+                <h2 id="stats-played">0</h2>
+                <p>Played</p>
+                <p class="japanese">プレイ回数</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 id="stats-win-rate">0%</h2>
+                <p>Win Rate</p>
+                <p class="japanese">勝率</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 id="stats-streak">0</h2>
+                <p>Streak</p>
+                <p class="japanese">連勝</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 id="stats-best-streak">0</h2>
+                <p>Best Streak</p>
+                <p class="japanese">最高連勝</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Guess Distribution -->
+        <h3>Guess Distribution</h3>
+        <p class="japanese">正解までの回数</p>
+
+        <div id="guess-distribution"></div>
+
+        <button id="close-stats-bottom">Close</button>
 
     </dialog>
 

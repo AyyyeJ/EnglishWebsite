@@ -5,6 +5,11 @@
     "partOfSpeech": "article"
   },
   {
+    "english": "a.m.",
+    "japanese": "午前",
+    "partOfSpeech": null
+  },
+  {
     "english": "able",
     "japanese": "～することができる",
     "partOfSpeech": "adjective"
@@ -105,6 +110,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "acted",
+    "japanese": "actの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "acting",
+    "japanese": "actの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "action",
     "japanese": "行動, 活動",
     "partOfSpeech": "noun"
@@ -125,6 +140,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "acts",
+    "japanese": "actの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "actually",
     "japanese": "実際には",
     "partOfSpeech": "adverb"
@@ -135,9 +155,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "added",
+    "japanese": "addの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "adding",
+    "japanese": "addの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "address",
     "japanese": "住所, アドレス",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "adds",
+    "japanese": "addの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "advantage",
@@ -157,6 +192,21 @@
   {
     "english": "advise",
     "japanese": "助言する, 忠告する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "advised",
+    "japanese": "adviseの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "advises",
+    "japanese": "adviseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "advising",
+    "japanese": "adviseの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -202,6 +252,21 @@
   {
     "english": "agree",
     "japanese": "賛成する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "agreed",
+    "japanese": "agreeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "agreeing",
+    "japanese": "agreeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "agrees",
+    "japanese": "agreeの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -301,13 +366,8 @@
   },
   {
     "english": "am",
-    "japanese": "～である, ～にいる［ある］",
+    "japanese": "～である, ～にいる［ある］ / beの現在形",
     "partOfSpeech": "verb"
-  },
-  {
-    "english": "a.m.",
-    "japanese": "午前",
-    "partOfSpeech": null
   },
   {
     "english": "amazing",
@@ -417,6 +477,21 @@
   {
     "english": "announce",
     "japanese": "～と発表する, 知らせる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "announced",
+    "japanese": "announceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "announces",
+    "japanese": "announceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "announcing",
+    "japanese": "announceの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -546,7 +621,7 @@
   },
   {
     "english": "are",
-    "japanese": "～である, ～にいる［ある］",
+    "japanese": "～である, ～にいる［ある］ / beの現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -595,6 +670,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "arrived",
+    "japanese": "arriveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "arrives",
+    "japanese": "arriveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "arriving",
+    "japanese": "arriveの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "arrow",
     "japanese": "矢, 矢印",
     "partOfSpeech": "noun"
@@ -637,6 +727,21 @@
   {
     "english": "ask",
     "japanese": "（～に）たずねる, （～に）頼む",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "asked",
+    "japanese": "askの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "asking",
+    "japanese": "askの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "asks",
+    "japanese": "askの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -720,6 +825,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "awakes",
+    "japanese": "awakeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "awaking",
+    "japanese": "awakeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "away",
     "japanese": "離れて",
     "partOfSpeech": "adverb"
@@ -728,6 +843,16 @@
     "english": "awful",
     "japanese": "ひどい, ものすごい",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "awoke",
+    "japanese": "awakeの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "awoken",
+    "japanese": "awakeの過去分詞",
+    "partOfSpeech": "verb"
   },
   {
     "english": "baby",
@@ -765,13 +890,13 @@
     "partOfSpeech": "adjective"
   },
   {
-    "english": "badminton",
-    "japanese": "バドミントン",
+    "english": "badge",
+    "japanese": "バッジ",
     "partOfSpeech": "noun"
   },
   {
-    "english": "badge",
-    "japanese": "バッジ",
+    "english": "badminton",
+    "japanese": "バドミントン",
     "partOfSpeech": "noun"
   },
   {
@@ -785,6 +910,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "baked",
+    "japanese": "bakeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "baker",
     "japanese": "パン職人",
     "partOfSpeech": "noun"
@@ -793,6 +923,16 @@
     "english": "bakery",
     "japanese": "製パン所, ベーカリー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "bakes",
+    "japanese": "bakeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "baking",
+    "japanese": "bakeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "balcony",
@@ -985,6 +1125,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "become",
+    "japanese": "becomeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "becomes",
+    "japanese": "becomeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "becoming",
+    "japanese": "becomeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "bed",
     "japanese": "ベッド",
     "partOfSpeech": "noun"
@@ -1045,9 +1200,19 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "begining",
+    "japanese": "beginの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "beginner",
     "japanese": "初心者",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "begins",
+    "japanese": "beginの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "begun",
@@ -1065,8 +1230,28 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "being",
+    "japanese": "beの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "believe",
     "japanese": "～を信じる, ～だと信じる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "believed",
+    "japanese": "believeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "believes",
+    "japanese": "believeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "believing",
+    "japanese": "believeの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -1077,6 +1262,21 @@
   {
     "english": "belong",
     "japanese": "～に所属している",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "belonged",
+    "japanese": "belongの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "belonging",
+    "japanese": "belongの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "belongs",
+    "japanese": "belongの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -1215,8 +1415,28 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "bled",
+    "japanese": "bleedの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "bleed",
     "japanese": "出血する, 血を流す",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "bleeding",
+    "japanese": "bleedの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "bleeds",
+    "japanese": "bleedの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "blew",
+    "japanese": "blowの過去形",
     "partOfSpeech": "verb"
   },
   {
@@ -1242,6 +1462,21 @@
   {
     "english": "blow",
     "japanese": "（～を）吹く",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "blowing",
+    "japanese": "blowの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "blown",
+    "japanese": "blowの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "blows",
+    "japanese": "blowの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -1295,9 +1530,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "boiled",
+    "japanese": "boilの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "boiler",
     "japanese": "給湯器, ボイラー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "boiling",
+    "japanese": "boilの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "boils",
+    "japanese": "boilの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "bomb",
@@ -1305,9 +1555,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "bombed",
+    "japanese": "bombの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "bombing",
     "japanese": "爆撃",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "bombing",
+    "japanese": "bombの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "bombs",
+    "japanese": "bombの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "bone",
@@ -1357,6 +1622,21 @@
   {
     "english": "borrow",
     "japanese": "借りる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "borrowed",
+    "japanese": "borrowの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "borrowing",
+    "japanese": "borrowの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "borrows",
+    "japanese": "borrowの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -1450,6 +1730,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "breaking",
+    "japanese": "breakの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "breaks",
+    "japanese": "breakの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "breaststroke",
     "japanese": "平泳ぎ",
     "partOfSpeech": "noun"
@@ -1467,6 +1757,16 @@
   {
     "english": "bring",
     "japanese": "～を持ってくる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "bringing",
+    "japanese": "bringの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "brings",
+    "japanese": "bringの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -1530,6 +1830,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "building",
+    "japanese": "buildの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "builds",
+    "japanese": "buildの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "built",
     "japanese": "buildの過去形、過去分詞",
     "partOfSpeech": "verb"
@@ -1562,6 +1872,26 @@
   {
     "english": "burn",
     "japanese": "燃える, ～を燃やす",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "burned",
+    "japanese": "burnの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "burning",
+    "japanese": "burnの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "burns",
+    "japanese": "burnの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "burnt",
+    "japanese": "burnの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -1605,6 +1935,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "buying",
+    "japanese": "buyの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "buys",
+    "japanese": "buyの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "by",
     "japanese": "～によって, ～ごとに",
     "partOfSpeech": "preposition"
@@ -1625,13 +1965,13 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "café",
-    "japanese": "カフェ",
+    "english": "cafeteria",
+    "japanese": "カフェテリア",
     "partOfSpeech": "noun"
   },
   {
-    "english": "cafeteria",
-    "japanese": "カフェテリア",
+    "english": "café",
+    "japanese": "カフェ",
     "partOfSpeech": "noun"
   },
   {
@@ -1660,13 +2000,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "called",
+    "japanese": "callの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "calligraphy",
     "japanese": "書道",
     "partOfSpeech": "noun"
   },
   {
+    "english": "calling",
+    "japanese": "callの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "calls",
+    "japanese": "callの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "calm",
     "japanese": "～を静める, なだめる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "calmed",
+    "japanese": "calmの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "calming",
+    "japanese": "calmの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "calms",
+    "japanese": "calmの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -1775,6 +2145,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "captured",
+    "japanese": "captureの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "captures",
+    "japanese": "captureの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "capturing",
+    "japanese": "captureの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "car",
     "japanese": "車",
     "partOfSpeech": "noun"
@@ -1810,6 +2195,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "cared",
+    "japanese": "careの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "careful",
     "japanese": "注意深い",
     "partOfSpeech": "adjective"
@@ -1818,6 +2208,16 @@
     "english": "carefully",
     "japanese": "注意深く",
     "partOfSpeech": "adverb"
+  },
+  {
+    "english": "cares",
+    "japanese": "careの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "caring",
+    "japanese": "careの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "carnation",
@@ -1840,6 +2240,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "carried",
+    "japanese": "carryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "carries",
+    "japanese": "carryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "carrot",
     "japanese": "ニンジン",
     "partOfSpeech": "noun"
@@ -1847,6 +2257,11 @@
   {
     "english": "carry",
     "japanese": "～を運ぶ",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "carrying",
+    "japanese": "carryの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -1895,6 +2310,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "catches",
+    "japanese": "catchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "catching",
+    "japanese": "catchの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "caterpillar",
     "japanese": "毛虫",
     "partOfSpeech": "noun"
@@ -1915,6 +2340,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "caused",
+    "japanese": "causeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "causes",
+    "japanese": "causeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "causing",
+    "japanese": "causeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "cave",
     "japanese": "洞窟",
     "partOfSpeech": "noun"
@@ -1932,6 +2372,21 @@
   {
     "english": "celebrate",
     "japanese": "～を祝う",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "celebrated",
+    "japanese": "celebrateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "celebrates",
+    "japanese": "celebrateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "celebrating",
+    "japanese": "celebrateの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -1995,6 +2450,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "challenged",
+    "japanese": "challengeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "challenges",
+    "japanese": "challengeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "challenging",
+    "japanese": "challengeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "chameleon",
     "japanese": "カメレオン",
     "partOfSpeech": "noun"
@@ -2013,6 +2483,21 @@
     "english": "change",
     "japanese": "変化",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "changed",
+    "japanese": "changeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "changes",
+    "japanese": "changeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "changing",
+    "japanese": "changeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "character",
@@ -2035,6 +2520,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "chats",
+    "japanese": "chatの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "chatted",
+    "japanese": "chatの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "chatting",
+    "japanese": "chatの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "cheap",
     "japanese": "安い",
     "partOfSpeech": "adjective"
@@ -2048,6 +2548,21 @@
     "english": "check",
     "japanese": "格子じま, チェック模様",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "checked",
+    "japanese": "checkの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "checking",
+    "japanese": "checkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "checks",
+    "japanese": "checkの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "cheek",
@@ -2220,6 +2735,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "clapped",
+    "japanese": "clapの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "clapping",
+    "japanese": "clapの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "claps",
+    "japanese": "clapの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "clarinet",
     "japanese": "クラリネット",
     "partOfSpeech": "noun"
@@ -2255,6 +2785,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "cleaned",
+    "japanese": "cleanの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "cleaner",
     "japanese": "そうじ機",
     "partOfSpeech": "noun"
@@ -2263,6 +2798,16 @@
     "english": "cleaning",
     "japanese": "そうじ, クリーニング",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "cleaning",
+    "japanese": "cleanの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "cleans",
+    "japanese": "cleanの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "clear",
@@ -2290,9 +2835,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "climbed",
+    "japanese": "climbの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "climbing",
     "japanese": "登山",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "climbing",
+    "japanese": "climbの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "climbs",
+    "japanese": "climbの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "close",
@@ -2305,9 +2865,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "closed",
+    "japanese": "closeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "closes",
+    "japanese": "closeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "closet",
     "japanese": "戸棚",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "closing",
+    "japanese": "closeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "closure",
@@ -2385,9 +2960,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "collected",
+    "japanese": "collectの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "collecting",
+    "japanese": "collectの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "collection",
     "japanese": "収集物, コレクション",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "collects",
+    "japanese": "collectの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "college",
@@ -2420,6 +3010,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "come",
+    "japanese": "comeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "comedian",
     "japanese": "コメディアン",
     "partOfSpeech": "noun"
@@ -2428,6 +3023,11 @@
     "english": "comedy",
     "japanese": "喜劇",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "comes",
+    "japanese": "comeの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "comet",
@@ -2450,8 +3050,28 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "coming",
+    "japanese": "comeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "communicate",
     "japanese": "～に伝達する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "communicated",
+    "japanese": "communicateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "communicates",
+    "japanese": "communicateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "communicating",
+    "japanese": "communicateの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -2480,6 +3100,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "compared",
+    "japanese": "compareの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "compares",
+    "japanese": "compareの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "comparing",
+    "japanese": "compareの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "compass",
     "japanese": "コンパス",
     "partOfSpeech": "noun"
@@ -2487,6 +3122,21 @@
   {
     "english": "complain",
     "japanese": "不平を言う",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "complained",
+    "japanese": "complainの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "complaining",
+    "japanese": "complainの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "complains",
+    "japanese": "complainの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -2515,6 +3165,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "connected",
+    "japanese": "connectの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "connecting",
+    "japanese": "connectの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "connects",
+    "japanese": "connectの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "conscious",
     "japanese": "～に気づいている, ～を意識している",
     "partOfSpeech": "adjective"
@@ -2522,6 +3187,21 @@
   {
     "english": "consider",
     "japanese": "～をよく考える",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "considered",
+    "japanese": "considerの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "considering",
+    "japanese": "considerの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "considers",
+    "japanese": "considerの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -2535,9 +3215,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "contained",
+    "japanese": "containの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "container",
     "japanese": "容器, 入れ物",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "containing",
+    "japanese": "containの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "contains",
+    "japanese": "containの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "contest",
@@ -2555,6 +3250,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "continued",
+    "japanese": "continueの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "continues",
+    "japanese": "continueの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "continuing",
+    "japanese": "continueの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "contrabass",
     "japanese": "コントラバス",
     "partOfSpeech": "noun"
@@ -2562,6 +3272,21 @@
   {
     "english": "contribute",
     "japanese": "貢献する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "contributed",
+    "japanese": "contributeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "contributes",
+    "japanese": "contributeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "contributing",
+    "japanese": "contributeの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -2590,6 +3315,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "cooked",
+    "japanese": "cookの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "cookie",
     "japanese": "クッキー",
     "partOfSpeech": "noun"
@@ -2598,6 +3328,16 @@
     "english": "cooking",
     "japanese": "料理",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "cooking",
+    "japanese": "cookの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "cooks",
+    "japanese": "cookの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "cool",
@@ -2660,6 +3400,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "coughed",
+    "japanese": "coughの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "coughing",
+    "japanese": "coughの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "coughs",
+    "japanese": "coughの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "could",
     "japanese": "canの過去形",
     "partOfSpeech": "verb"
@@ -2675,6 +3430,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "counted",
+    "japanese": "countの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "counting",
+    "japanese": "countの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "country",
     "japanese": "国",
     "partOfSpeech": "noun"
@@ -2683,6 +3448,11 @@
     "english": "countryside",
     "japanese": "いなか, 田園地帯",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "counts",
+    "japanese": "countの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "couple",
@@ -2718,6 +3488,21 @@
     "english": "cover",
     "japanese": "表紙",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "covered",
+    "japanese": "coverの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "covering",
+    "japanese": "coverの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "covers",
+    "japanese": "coverの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "cow",
@@ -2765,6 +3550,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "created",
+    "japanese": "createの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "creates",
+    "japanese": "createの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "creating",
+    "japanese": "createの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "creative",
     "japanese": "創造的な",
     "partOfSpeech": "adjective"
@@ -2773,6 +3573,16 @@
     "english": "cricket",
     "japanese": "コオロギ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "cried",
+    "japanese": "cryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "cries",
+    "japanese": "cryの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "crime",
@@ -2792,6 +3602,21 @@
   {
     "english": "cross",
     "japanese": "～を横切る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "crossed",
+    "japanese": "crossの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "crosses",
+    "japanese": "crossの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "crossing",
+    "japanese": "crossの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -2833,6 +3658,11 @@
     "english": "cry",
     "japanese": "叫び声, 泣き声",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "crying",
+    "japanese": "cryの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "cube",
@@ -2900,9 +3730,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "cut",
+    "japanese": "cutの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "cute",
     "japanese": "かわいい",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "cuting",
+    "japanese": "cutの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "cuts",
+    "japanese": "cutの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "cycling",
@@ -2955,6 +3800,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "damaged",
+    "japanese": "damageの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "damages",
+    "japanese": "damageの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "damaging",
+    "japanese": "damageの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dance",
     "japanese": "ダンス",
     "partOfSpeech": "noun"
@@ -2965,9 +3825,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "danced",
+    "japanese": "danceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dancer",
     "japanese": "ダンサー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "dances",
+    "japanese": "danceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dancing",
+    "japanese": "danceの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "dandelion",
@@ -3025,6 +3900,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "dealing",
+    "japanese": "dealの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "deals",
+    "japanese": "dealの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dealt",
+    "japanese": "dealの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dear",
     "japanese": "親愛なる",
     "partOfSpeech": "adjective"
@@ -3042,6 +3932,21 @@
   {
     "english": "decide",
     "japanese": "～を決心する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "decided",
+    "japanese": "decideの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "decides",
+    "japanese": "decideの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "deciding",
+    "japanese": "decideの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -3095,9 +4000,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "designed",
+    "japanese": "designの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "designer",
     "japanese": "デザイナー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "designing",
+    "japanese": "designの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "designs",
+    "japanese": "designの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "desk",
@@ -3112,6 +4032,21 @@
   {
     "english": "destroy",
     "japanese": "～を破壊する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "destroyed",
+    "japanese": "destroyの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "destroying",
+    "japanese": "destroyの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "destroys",
+    "japanese": "destroyの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3160,6 +4095,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "died",
+    "japanese": "dieの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dies",
+    "japanese": "dieの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dietician",
     "japanese": "栄養士",
     "partOfSpeech": "noun"
@@ -3190,9 +4135,19 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "digging",
+    "japanese": "digの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "digital",
     "japanese": "デジタル方式の",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "digs",
+    "japanese": "digの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "dinner",
@@ -3225,6 +4180,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "disagreed",
+    "japanese": "disagreeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "disagreeing",
+    "japanese": "disagreeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "disagrees",
+    "japanese": "disagreeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "disappointing",
     "japanese": "失望させる, がっかりさせる",
     "partOfSpeech": "adjective"
@@ -3252,6 +4222,21 @@
   {
     "english": "display",
     "japanese": "～を展示する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "displayed",
+    "japanese": "displayの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "displaying",
+    "japanese": "displayの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "displays",
+    "japanese": "displayの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3286,7 +4271,7 @@
   },
   {
     "english": "does",
-    "japanese": "doの3人称・単数・現在形",
+    "japanese": "doの3人称・単数・現在形 / doの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3298,6 +4283,11 @@
     "english": "dog",
     "japanese": "イヌ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "doing",
+    "japanese": "doの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "doll",
@@ -3317,6 +4307,21 @@
   {
     "english": "donate",
     "japanese": "寄付する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "donated",
+    "japanese": "donateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "donates",
+    "japanese": "donateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "donating",
+    "japanese": "donateの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -3405,8 +4410,18 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "drawing",
+    "japanese": "drawの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "drawn",
     "japanese": "drawの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "draws",
+    "japanese": "drawの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3420,14 +4435,34 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "dressed",
+    "japanese": "dressの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dresser",
     "japanese": "鏡台, ドレッサー",
     "partOfSpeech": "noun"
   },
   {
+    "english": "dresses",
+    "japanese": "dressの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "dressing",
     "japanese": "ドレッシング",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "dressing",
+    "japanese": "dressの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drew",
+    "japanese": "drawの過去形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "dribble",
@@ -3440,6 +4475,31 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "dribbled",
+    "japanese": "dribbleの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dribbles",
+    "japanese": "dribbleの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dribbling",
+    "japanese": "dribbleの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dried",
+    "japanese": "dryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dries",
+    "japanese": "dryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "drill",
     "japanese": "ドリル",
     "partOfSpeech": "noun"
@@ -3447,6 +4507,16 @@
   {
     "english": "drink",
     "japanese": "～を飲む",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drinking",
+    "japanese": "drinkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drinks",
+    "japanese": "drinkの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3470,6 +4540,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "drives",
+    "japanese": "driveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "driving",
+    "japanese": "driveの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "drone",
     "japanese": "ドローン",
     "partOfSpeech": "noun"
@@ -3485,6 +4565,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "dropped",
+    "japanese": "dropの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dropping",
+    "japanese": "dropの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drops",
+    "japanese": "dropの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "drove",
     "japanese": "driveの過去形",
     "partOfSpeech": "verb"
@@ -3492,6 +4587,21 @@
   {
     "english": "drown",
     "japanese": "おぼれさせる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drowned",
+    "japanese": "drownの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drowning",
+    "japanese": "drownの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "drowns",
+    "japanese": "drownの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3525,6 +4635,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "drying",
+    "japanese": "dryの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "Dublin",
     "japanese": "ダブリン",
     "partOfSpeech": "noun"
@@ -3545,6 +4660,11 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "dug",
+    "japanese": "digの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "durian",
     "japanese": "ドリアン",
     "partOfSpeech": "noun"
@@ -3562,6 +4682,26 @@
   {
     "english": "dye",
     "japanese": "～を染める",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dyed",
+    "japanese": "dyeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dyeing",
+    "japanese": "dyeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dyes",
+    "japanese": "dyeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "dying",
+    "japanese": "dieの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -3625,6 +4765,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "easily",
+    "japanese": "容易に",
+    "partOfSpeech": "adverb"
+  },
+  {
     "english": "east",
     "japanese": "東（の）",
     "partOfSpeech": "noun"
@@ -3645,11 +4790,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "easily",
-    "japanese": "容易に",
-    "partOfSpeech": "adverb"
-  },
-  {
     "english": "easy",
     "japanese": "容易な, やさしい",
     "partOfSpeech": "adjective"
@@ -3667,6 +4807,16 @@
   {
     "english": "eaten",
     "japanese": "eatの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "eating",
+    "japanese": "eatの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "eats",
+    "japanese": "eatの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -3895,6 +5045,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "enjoyed",
+    "japanese": "enjoyの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "enjoying",
+    "japanese": "enjoyの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "enjoys",
+    "japanese": "enjoyの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "enough",
     "japanese": "十分な［に］",
     "partOfSpeech": "adjective"
@@ -3920,14 +5085,14 @@
     "partOfSpeech": "adverb"
   },
   {
-    "english": "ethical",
-    "japanese": "倫理の, 道徳的な",
-    "partOfSpeech": "adjective"
-  },
-  {
     "english": "essay",
     "japanese": "評論, エッセイ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "ethical",
+    "japanese": "倫理の, 道徳的な",
+    "partOfSpeech": "adjective"
   },
   {
     "english": "EU",
@@ -4040,6 +5205,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "exchanged",
+    "japanese": "exchangeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "exchanges",
+    "japanese": "exchangeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "exchanging",
+    "japanese": "exchangeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "excited",
     "japanese": "興奮した",
     "partOfSpeech": "adjective"
@@ -4055,6 +5235,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "excused",
+    "japanese": "excuseの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "excuses",
+    "japanese": "excuseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "excusing",
+    "japanese": "excuseの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "exercise",
     "japanese": "運動する, 練習する",
     "partOfSpeech": "verb"
@@ -4063,6 +5258,21 @@
     "english": "exercise",
     "japanese": "運動, 練習",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "exercised",
+    "japanese": "exerciseの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "exercises",
+    "japanese": "exerciseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "exercising",
+    "japanese": "exerciseの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "exhausting",
@@ -4080,6 +5290,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "existed",
+    "japanese": "existの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "existing",
+    "japanese": "existの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "exists",
+    "japanese": "existの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "exit",
     "japanese": "出口",
     "partOfSpeech": "noun"
@@ -4087,6 +5312,21 @@
   {
     "english": "expect",
     "japanese": "～を予想する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expected",
+    "japanese": "expectの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expecting",
+    "japanese": "expectの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expects",
+    "japanese": "expectの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -4105,13 +5345,58 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "experienced",
+    "japanese": "experienceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "experiences",
+    "japanese": "experienceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "experiencing",
+    "japanese": "experienceの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "explain",
     "japanese": "～を説明する",
     "partOfSpeech": "verb"
   },
   {
+    "english": "explained",
+    "japanese": "explainの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "explaining",
+    "japanese": "explainの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "explains",
+    "japanese": "explainの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "express",
     "japanese": "～を表現する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expressed",
+    "japanese": "expressの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expresses",
+    "japanese": "expressの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "expressing",
+    "japanese": "expressの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -4170,6 +5455,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "failed",
+    "japanese": "failの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "failing",
+    "japanese": "failの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fails",
+    "japanese": "failの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "fair-trade",
     "japanese": "公正取引の",
     "partOfSpeech": "adjective"
@@ -4182,6 +5482,16 @@
   {
     "english": "fallen",
     "japanese": "fallの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "falling",
+    "japanese": "fallの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "falls",
+    "japanese": "fallの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -4310,6 +5620,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "feeling",
+    "japanese": "feelの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "feels",
+    "japanese": "feelの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "feet",
     "japanese": "footの複数形",
     "partOfSpeech": "noun"
@@ -4321,7 +5641,7 @@
   },
   {
     "english": "felt",
-    "japanese": "feelの過去形, 過去分詞",
+    "japanese": "feelの過去形, 過去分詞 / feelの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -4430,6 +5750,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "fighting",
+    "japanese": "fightの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fights",
+    "japanese": "fightの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "figure",
     "japanese": "数字, 姿",
     "partOfSpeech": "noun"
@@ -4447,6 +5777,21 @@
   {
     "english": "fill",
     "japanese": "～で満たす",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "filled",
+    "japanese": "fillの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "filling",
+    "japanese": "fillの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fills",
+    "japanese": "fillの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -4475,6 +5820,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "finding",
+    "japanese": "findの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "finds",
+    "japanese": "findの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "fine",
     "japanese": "素晴らしい, 元気な",
     "partOfSpeech": "adjective"
@@ -4487,6 +5842,21 @@
   {
     "english": "finish",
     "japanese": "～を終える, 終わる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "finished",
+    "japanese": "finishの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "finishes",
+    "japanese": "finishの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "finishing",
+    "japanese": "finishの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -4565,6 +5935,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "fixed",
+    "japanese": "fixの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fixes",
+    "japanese": "fixの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "fixing",
+    "japanese": "fixの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "flag",
     "japanese": "旗",
     "partOfSpeech": "noun"
@@ -4597,6 +5982,11 @@
   {
     "english": "flew",
     "japanese": "flyの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "flies",
+    "japanese": "flyの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -4645,6 +6035,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "flying",
+    "japanese": "flyの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "foal",
     "japanese": "子馬",
     "partOfSpeech": "noun"
@@ -4665,6 +6060,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "folded",
+    "japanese": "foldの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "folding",
+    "japanese": "foldの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "folds",
+    "japanese": "foldの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "folk",
     "japanese": "人々",
     "partOfSpeech": "noun"
@@ -4677,6 +6087,21 @@
   {
     "english": "follow",
     "japanese": "～について行く, ～を追う",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "followed",
+    "japanese": "followの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "following",
+    "japanese": "followの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "follows",
+    "japanese": "followの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -4710,6 +6135,26 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "forecast",
+    "japanese": "forecastの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "forecasted",
+    "japanese": "forecastの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "forecasting",
+    "japanese": "forecastの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "forecasts",
+    "japanese": "forecastの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "forehead",
     "japanese": "おでこ",
     "partOfSpeech": "noun"
@@ -4735,8 +6180,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "forgeting",
+    "japanese": "forgetの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "forgets",
+    "japanese": "forgetの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "forgot",
-    "japanese": "forgetの過去形, 過去分詞",
+    "japanese": "forgetの過去形, 過去分詞 / forgetの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -4781,12 +6236,12 @@
   },
   {
     "english": "fought",
-    "japanese": "fightの過去形, 過去分詞",
+    "japanese": "fightの過去形, 過去分詞 / fightの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
     "english": "found",
-    "japanese": "findの過去形, 過去分詞",
+    "japanese": "findの過去形, 過去分詞 / findの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -4900,11 +6355,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "frying pan",
-    "japanese": "フライパン",
-    "partOfSpeech": "noun"
-  },
-  {
     "english": "frog",
     "japanese": "カエル",
     "partOfSpeech": "noun"
@@ -4932,6 +6382,11 @@
   {
     "english": "fry",
     "japanese": "揚げ物, フライ",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "frying pan",
+    "japanese": "フライパン",
     "partOfSpeech": "noun"
   },
   {
@@ -4967,6 +6422,21 @@
   {
     "english": "gain",
     "japanese": "～を手に入れる, 得る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gained",
+    "japanese": "gainの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gaining",
+    "japanese": "gainの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gains",
+    "japanese": "gainの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5015,6 +6485,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "gathered",
+    "japanese": "gatherの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gathering",
+    "japanese": "gatherの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gathers",
+    "japanese": "gatherの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "gave",
     "japanese": "giveの過去形",
     "partOfSpeech": "verb"
@@ -5060,6 +6545,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "gets",
+    "japanese": "getの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "getting",
+    "japanese": "getの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "Ghana",
+    "japanese": "ガーナ",
+    "partOfSpeech": "noun"
+  },
+  {
     "english": "ghost",
     "japanese": "幽霊",
     "partOfSpeech": "noun"
@@ -5068,11 +6568,6 @@
     "english": "giant",
     "japanese": "巨大な",
     "partOfSpeech": "adjective"
-  },
-  {
-    "english": "Ghana",
-    "japanese": "ガーナ",
-    "partOfSpeech": "noun"
   },
   {
     "english": "ginger",
@@ -5092,6 +6587,16 @@
   {
     "english": "given",
     "japanese": "giveの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "gives",
+    "japanese": "giveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "giving",
+    "japanese": "giveの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -5143,6 +6648,16 @@
     "english": "goat",
     "japanese": "ヤギ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "goes",
+    "japanese": "goの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "going",
+    "japanese": "goの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "gold",
@@ -5201,7 +6716,7 @@
   },
   {
     "english": "got",
-    "japanese": "getの過去形, 過去分詞",
+    "japanese": "getの過去形, 過去分詞 / getの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -5365,8 +6880,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "growing",
+    "japanese": "growの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "grown",
     "japanese": "growの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "grows",
+    "japanese": "growの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5377,6 +6902,21 @@
   {
     "english": "guess",
     "japanese": "推測する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "guessed",
+    "japanese": "guessの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "guesses",
+    "japanese": "guessの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "guessing",
+    "japanese": "guessの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -5421,7 +6961,7 @@
   },
   {
     "english": "had",
-    "japanese": "haveの過去形, 過去分詞",
+    "japanese": "haveの過去形, 過去分詞 / haveの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -5530,8 +7070,38 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "hanged",
+    "japanese": "hangの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hanging",
+    "japanese": "hangの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hangs",
+    "japanese": "hangの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "happen",
     "japanese": "起こる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "happened",
+    "japanese": "happenの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "happening",
+    "japanese": "happenの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "happens",
+    "japanese": "happenの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5581,7 +7151,7 @@
   },
   {
     "english": "has",
-    "japanese": "haveの3人称・単数・現在形",
+    "japanese": "haveの3人称・単数・現在形 / haveの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5595,8 +7165,28 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "hated",
+    "japanese": "hateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hates",
+    "japanese": "hateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hating",
+    "japanese": "hateの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "have",
     "japanese": "～を持っている, ～を食べる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "having",
+    "japanese": "haveの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -5630,6 +7220,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "healed",
+    "japanese": "healの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "healing",
+    "japanese": "healの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "heals",
+    "japanese": "healの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "health",
     "japanese": "健康",
     "partOfSpeech": "noun"
@@ -5646,13 +7251,23 @@
   },
   {
     "english": "heard",
-    "japanese": "hearの過去形, 過去分詞",
+    "japanese": "hearの過去形, 過去分詞 / hearの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
     "english": "hearing",
     "japanese": "聴力, 聞くこと",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "hearing",
+    "japanese": "hearの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hears",
+    "japanese": "hearの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "heart",
@@ -5675,9 +7290,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "heated",
+    "japanese": "heatの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "heater",
     "japanese": "暖房器具, ヒーター",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "heating",
+    "japanese": "heatの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "heats",
+    "japanese": "heatの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "heavy",
@@ -5701,7 +7331,7 @@
   },
   {
     "english": "held",
-    "japanese": "holdの過去形, 過去分詞",
+    "japanese": "holdの過去形, 過去分詞 / holdの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -5722,6 +7352,21 @@
   {
     "english": "help",
     "japanese": "～を手伝う, ～を助ける",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "helped",
+    "japanese": "helpの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "helping",
+    "japanese": "helpの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "helps",
+    "japanese": "helpの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5805,9 +7450,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "hiked",
+    "japanese": "hikeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hikes",
+    "japanese": "hikeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "hiking",
     "japanese": "ハイキング",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "hiking",
+    "japanese": "hikeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "hill",
@@ -5860,6 +7520,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "hit",
+    "japanese": "hitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hits",
+    "japanese": "hitの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hitting",
+    "japanese": "hitの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "hobby",
     "japanese": "趣味",
     "partOfSpeech": "noun"
@@ -5872,6 +7547,16 @@
   {
     "english": "hold",
     "japanese": "～を（しっかり）持つ",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "holding",
+    "japanese": "holdの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "holds",
+    "japanese": "holdの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -5950,6 +7635,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "hoped",
+    "japanese": "hopeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hopes",
+    "japanese": "hopeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hoping",
+    "japanese": "hopeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "horn",
     "japanese": "角, 警笛",
     "partOfSpeech": "noun"
@@ -6010,6 +7710,21 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "hugged",
+    "japanese": "hugの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hugging",
+    "japanese": "hugの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hugs",
+    "japanese": "hugの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "huh",
     "japanese": "～でしょう, えっ",
     "partOfSpeech": "interjection"
@@ -6045,6 +7760,11 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "hung",
+    "japanese": "hangの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "Hungary",
     "japanese": "ハンガリー",
     "partOfSpeech": "noun"
@@ -6065,13 +7785,43 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "hurried",
+    "japanese": "hurryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hurries",
+    "japanese": "hurryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "hurry",
     "japanese": "急ぐ",
     "partOfSpeech": "verb"
   },
   {
+    "english": "hurrying",
+    "japanese": "hurryの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "hurt",
     "japanese": "～を傷つける",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hurt",
+    "japanese": "hurtの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hurting",
+    "japanese": "hurtの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "hurts",
+    "japanese": "hurtの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -6130,6 +7880,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "imagined",
+    "japanese": "imagineの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "imagines",
+    "japanese": "imagineの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "imagining",
+    "japanese": "imagineの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "impact",
     "japanese": "強い影響（力）",
     "partOfSpeech": "noun"
@@ -6150,8 +7915,38 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "impressed",
+    "japanese": "impressの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "impresses",
+    "japanese": "impressの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "impressing",
+    "japanese": "impressの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "improve",
     "japanese": "～をよりよくする, 進歩させる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "improved",
+    "japanese": "improveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "improves",
+    "japanese": "improveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "improving",
+    "japanese": "improveの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -6167,6 +7962,21 @@
   {
     "english": "increase",
     "japanese": "増える, ～を増やす",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "increased",
+    "japanese": "increaseの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "increases",
+    "japanese": "increaseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "increasing",
+    "japanese": "increaseの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -6270,6 +8080,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "invited",
+    "japanese": "inviteの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "invites",
+    "japanese": "inviteの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "inviting",
+    "japanese": "inviteの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "Ireland",
     "japanese": "アイルランド共和国",
     "partOfSpeech": "noun"
@@ -6285,8 +8110,23 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "ironed",
+    "japanese": "ironの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "ironing",
+    "japanese": "ironの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "irons",
+    "japanese": "ironの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "is",
-    "japanese": "～である, ～にいる［ある］",
+    "japanese": "～である, ～にいる［ある］ / beの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -6332,6 +8172,11 @@
   {
     "english": "ivory",
     "japanese": "象牙",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "J-pop",
+    "japanese": "Jポップ",
     "partOfSpeech": "noun"
   },
   {
@@ -6440,6 +8285,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "joined",
+    "japanese": "joinの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "joining",
+    "japanese": "joinの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "joins",
+    "japanese": "joinの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "joker",
     "japanese": "冗談を言う人, （トランプの）ジョーカー",
     "partOfSpeech": "noun"
@@ -6452,11 +8312,6 @@
   {
     "english": "journalist",
     "japanese": "ジャーナリスト, 新聞［雑誌］記者",
-    "partOfSpeech": "noun"
-  },
-  {
-    "english": "J-pop",
-    "japanese": "Jポップ",
     "partOfSpeech": "noun"
   },
   {
@@ -6495,6 +8350,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "jumped",
+    "japanese": "jumpの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "jumping",
+    "japanese": "jumpの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "jumps",
+    "japanese": "jumpの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "June",
     "japanese": "6月",
     "partOfSpeech": "noun"
@@ -6525,6 +8395,11 @@
     "partOfSpeech": "adverb"
   },
   {
+    "english": "K-pop",
+    "japanese": "Kポップ",
+    "partOfSpeech": "noun"
+  },
+  {
     "english": "kangaroo",
     "japanese": "カンガルー",
     "partOfSpeech": "noun"
@@ -6550,6 +8425,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "keeping",
+    "japanese": "keepの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "keeps",
+    "japanese": "keepの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "kennel",
     "japanese": "犬小屋",
     "partOfSpeech": "noun"
@@ -6571,7 +8456,7 @@
   },
   {
     "english": "kept",
-    "japanese": "keepの過去形, 過去分詞",
+    "japanese": "keepの過去形, 過去分詞 / keepの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -6605,6 +8490,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "kicked",
+    "japanese": "kickの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "kicking",
+    "japanese": "kickの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "kicks",
+    "japanese": "kickの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "kid",
     "japanese": "子ども",
     "partOfSpeech": "noun"
@@ -6612,6 +8512,21 @@
   {
     "english": "kill",
     "japanese": "～を殺す",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "killed",
+    "japanese": "killの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "killing",
+    "japanese": "killの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "kills",
+    "japanese": "killの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -6653,6 +8568,21 @@
     "english": "kiss",
     "japanese": "キス",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "kissed",
+    "japanese": "kissの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "kisses",
+    "japanese": "kissの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "kissing",
+    "japanese": "kissの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "kitchen",
@@ -6705,9 +8635,29 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "knit",
+    "japanese": "knitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "knits",
+    "japanese": "knitの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "knitted",
+    "japanese": "knitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "knitting",
     "japanese": "編み物",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "knitting",
+    "japanese": "knitの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "knock",
@@ -6720,13 +8670,38 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "knocked",
+    "japanese": "knockの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "knocking",
+    "japanese": "knockの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "knocks",
+    "japanese": "knockの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "know",
     "japanese": "～を知っている, ～を知る",
     "partOfSpeech": "verb"
   },
   {
+    "english": "knowing",
+    "japanese": "knowの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "known",
     "japanese": "knowの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "knows",
+    "japanese": "knowの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -6750,11 +8725,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "K-pop",
-    "japanese": "Kポップ",
-    "partOfSpeech": "noun"
-  },
-  {
     "english": "label",
     "japanese": "ラベル",
     "partOfSpeech": "noun"
@@ -6773,6 +8743,16 @@
     "english": "ladybug",
     "japanese": "テントウムシ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "laid",
+    "japanese": "layの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lain",
+    "japanese": "lieの過去分詞",
+    "partOfSpeech": "verb"
   },
   {
     "english": "lake",
@@ -6800,9 +8780,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "landed",
+    "japanese": "landの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "landing",
+    "japanese": "landの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "landmine",
     "japanese": "地雷",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "lands",
+    "japanese": "landの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "language",
@@ -6837,6 +8832,21 @@
   {
     "english": "last",
     "japanese": "続く, もつ",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lasted",
+    "japanese": "lastの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lasting",
+    "japanese": "lastの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lasts",
+    "japanese": "lastの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -6880,6 +8890,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "lay",
+    "japanese": "lieの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "laying",
+    "japanese": "layの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lays",
+    "japanese": "layの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lazy",
     "japanese": "怠惰な",
     "partOfSpeech": "adjective"
@@ -6905,6 +8930,26 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "learned",
+    "japanese": "learnの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "learning",
+    "japanese": "learnの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "learns",
+    "japanese": "learnの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "learnt",
+    "japanese": "learnの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "least",
     "japanese": "最小の",
     "partOfSpeech": "adjective"
@@ -6912,6 +8957,16 @@
   {
     "english": "leave",
     "japanese": "（～を）出発する, （～を）去る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "leaves",
+    "japanese": "leaveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "leaving",
+    "japanese": "leaveの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -6936,7 +8991,7 @@
   },
   {
     "english": "left",
-    "japanese": "leaveの過去形, 過去分詞",
+    "japanese": "leaveの過去形, 過去分詞 / leaveの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -6955,8 +9010,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "lending",
+    "japanese": "lendの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lends",
+    "japanese": "lendの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lent",
-    "japanese": "lendの過去形, 過去分詞",
+    "japanese": "lendの過去形, 過去分詞 / lendの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -6977,6 +9042,21 @@
   {
     "english": "let",
     "japanese": "～させる, letの過去形・過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "let",
+    "japanese": "letの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "leting",
+    "japanese": "letの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lets",
+    "japanese": "letの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -7007,6 +9087,11 @@
   {
     "english": "lie",
     "japanese": "横になる, 横たわる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "lies",
+    "japanese": "lieの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -7050,6 +9135,21 @@
     "partOfSpeech": "preposition"
   },
   {
+    "english": "liked",
+    "japanese": "likeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "likes",
+    "japanese": "likeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "liking",
+    "japanese": "likeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lily",
     "japanese": "ユリ",
     "partOfSpeech": "noun"
@@ -7082,6 +9182,21 @@
   {
     "english": "listen",
     "japanese": "聞く",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "listened",
+    "japanese": "listenの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "listening",
+    "japanese": "listenの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "listens",
+    "japanese": "listenの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -7125,9 +9240,19 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "lived",
+    "japanese": "liveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lives",
     "japanese": "lifeの複数形",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "lives",
+    "japanese": "liveの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "living",
@@ -7138,6 +9263,11 @@
     "english": "living",
     "japanese": "生計",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "living",
+    "japanese": "liveの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "lizard",
@@ -7160,9 +9290,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "locked",
+    "japanese": "lockの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "locker",
     "japanese": "ロッカー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "locking",
+    "japanese": "lockの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "locks",
+    "japanese": "lockの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "lollipop",
@@ -7205,8 +9350,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "loses",
+    "japanese": "loseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "losing",
+    "japanese": "loseの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lost",
-    "japanese": "loseの過去形, 過去分詞",
+    "japanese": "loseの過去形, 過去分詞 / loseの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -7240,9 +9395,24 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "loved",
+    "japanese": "loveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "lovely",
     "japanese": "美しい",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "loves",
+    "japanese": "loveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "loving",
+    "japanese": "loveの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "low",
@@ -7280,6 +9450,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "lying",
+    "japanese": "lieの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "macaroni",
     "japanese": "マカロニ",
     "partOfSpeech": "noun"
@@ -7296,7 +9471,7 @@
   },
   {
     "english": "made",
-    "japanese": "makeの過去形, 過去分詞",
+    "japanese": "makeの過去形, 過去分詞 / makeの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -7330,6 +9505,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "makes",
+    "japanese": "makeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "making",
+    "japanese": "makeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "Malaysia",
     "japanese": "マレーシア",
     "partOfSpeech": "noun"
@@ -7350,9 +9535,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "managed",
+    "japanese": "manageの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "manager",
     "japanese": "管理する人",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "manages",
+    "japanese": "manageの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "managing",
+    "japanese": "manageの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "mandolin",
@@ -7430,6 +9630,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "marched",
+    "japanese": "marchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marches",
+    "japanese": "marchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marching",
+    "japanese": "marchの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "marimba",
     "japanese": "マリンバ",
     "partOfSpeech": "noun"
@@ -7445,6 +9660,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "marked",
+    "japanese": "markの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "marker",
     "japanese": "印をつける人［もの］",
     "partOfSpeech": "noun"
@@ -7455,8 +9675,33 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "marking",
+    "japanese": "markの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marks",
+    "japanese": "markの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "married",
+    "japanese": "marryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marries",
+    "japanese": "marryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "marry",
     "japanese": "結婚する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "marrying",
+    "japanese": "marryの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -7492,6 +9737,21 @@
   {
     "english": "match",
     "japanese": "～と調和する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "matched",
+    "japanese": "matchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "matches",
+    "japanese": "matchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "matching",
+    "japanese": "matchの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -7550,8 +9810,18 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "meaning",
+    "japanese": "meanの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "means",
+    "japanese": "meanの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "meant",
-    "japanese": "meanの過去形, 過去分詞",
+    "japanese": "meanの過去形, 過去分詞 / meanの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -7588,6 +9858,16 @@
     "english": "meeting",
     "japanese": "会議, 会",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "meeting",
+    "japanese": "meetの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "meets",
+    "japanese": "meetの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "melon",
@@ -7631,7 +9911,7 @@
   },
   {
     "english": "met",
-    "japanese": "meetの過去形, 過去分詞",
+    "japanese": "meetの過去形, 過去分詞 / meetの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -7702,6 +9982,21 @@
   {
     "english": "mind",
     "japanese": "～を気にする",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "minded",
+    "japanese": "mindの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "minding",
+    "japanese": "mindの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "minds",
+    "japanese": "mindの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -7785,6 +10080,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "mixed",
+    "japanese": "mixの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "mixes",
+    "japanese": "mixの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "mixing",
+    "japanese": "mixの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "mmm",
     "japanese": "うーん",
     "partOfSpeech": "interjection"
@@ -7837,6 +10147,21 @@
   {
     "english": "monitor",
     "japanese": "～を監視する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "monitored",
+    "japanese": "monitorの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "monitoring",
+    "japanese": "monitorの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "monitors",
+    "japanese": "monitorの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -7960,9 +10285,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "moved",
+    "japanese": "moveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "moves",
+    "japanese": "moveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "movie",
     "japanese": "映画",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "moving",
+    "japanese": "moveの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "Mr.",
@@ -8135,9 +10475,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "needed",
+    "japanese": "needの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "needing",
+    "japanese": "needの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "needle",
     "japanese": "針",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "needs",
+    "japanese": "needの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "neighbor",
@@ -8175,6 +10530,11 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "New Zealand",
+    "japanese": "ニュージーランド",
+    "partOfSpeech": "noun"
+  },
+  {
     "english": "news",
     "japanese": "ニュース, 知らせ",
     "partOfSpeech": "noun"
@@ -8192,11 +10552,6 @@
   {
     "english": "newt",
     "japanese": "イモリ",
-    "partOfSpeech": "noun"
-  },
-  {
-    "english": "New Zealand",
-    "japanese": "ニュージーランド",
     "partOfSpeech": "noun"
   },
   {
@@ -8375,6 +10730,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "noticed",
+    "japanese": "noticeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "notices",
+    "japanese": "noticeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "noticing",
+    "japanese": "noticeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "November",
     "japanese": "11月",
     "partOfSpeech": "noun"
@@ -8425,11 +10795,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "o’clock",
-    "japanese": "～時",
-    "partOfSpeech": "preposition"
-  },
-  {
     "english": "October",
     "japanese": "10月",
     "partOfSpeech": "noun"
@@ -8468,11 +10833,6 @@
     "english": "oh",
     "japanese": "おお",
     "partOfSpeech": "interjection"
-  },
-  {
-    "english": "O’Hanlon",
-    "japanese": "オハンロン（人名）",
-    "partOfSpeech": "noun"
   },
   {
     "english": "oil",
@@ -8580,6 +10940,21 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "opened",
+    "japanese": "openの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "opening",
+    "japanese": "openの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "opens",
+    "japanese": "openの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "opportunity",
     "japanese": "機会",
     "partOfSpeech": "noun"
@@ -8622,6 +10997,21 @@
   {
     "english": "order",
     "japanese": "（～を）注文する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "ordered",
+    "japanese": "orderの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "ordering",
+    "japanese": "orderの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "orders",
+    "japanese": "orderの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -8745,9 +11135,44 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "owned",
+    "japanese": "ownの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "owning",
+    "japanese": "ownの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "owns",
+    "japanese": "ownの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "oyster",
     "japanese": "カキ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "o’clock",
+    "japanese": "～時",
+    "partOfSpeech": "preposition"
+  },
+  {
+    "english": "O’Hanlon",
+    "japanese": "オハンロン（人名）",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "P.E.",
+    "japanese": "体育",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "p.m.",
+    "japanese": "午後",
+    "partOfSpeech": null
   },
   {
     "english": "Pablo Picasso",
@@ -8763,6 +11188,11 @@
     "english": "page",
     "japanese": "ページ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "paid",
+    "japanese": "payの過去形、過去分詞",
+    "partOfSpeech": "verb"
   },
   {
     "english": "pain",
@@ -8785,6 +11215,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "painted",
+    "japanese": "paintの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "painter",
     "japanese": "画家",
     "partOfSpeech": "noun"
@@ -8793,6 +11228,16 @@
     "english": "painting",
     "japanese": "絵をかくこと, 絵",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "painting",
+    "japanese": "paintの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "paints",
+    "japanese": "paintの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "pair",
@@ -8860,6 +11305,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "pardoned",
+    "japanese": "pardonの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pardoning",
+    "japanese": "pardonの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pardons",
+    "japanese": "pardonの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "parent",
     "japanese": "親",
     "partOfSpeech": "noun"
@@ -8905,6 +11365,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "passed",
+    "japanese": "passの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "passes",
+    "japanese": "passの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "passing",
+    "japanese": "passの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "passport",
     "japanese": "パスポート",
     "partOfSpeech": "noun"
@@ -8935,6 +11410,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "pats",
+    "japanese": "patの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "patted",
+    "japanese": "patの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "patting",
+    "japanese": "patの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "paw",
     "japanese": "（イヌ・ネコ・クマなどの）足",
     "partOfSpeech": "noun"
@@ -8945,13 +11435,18 @@
     "partOfSpeech": "verb"
   },
   {
-    "english": "PC",
-    "japanese": "パソコン",
-    "partOfSpeech": "noun"
+    "english": "paying",
+    "japanese": "payの-ing形",
+    "partOfSpeech": "verb"
   },
   {
-    "english": "P.E.",
-    "japanese": "体育",
+    "english": "pays",
+    "japanese": "payの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "PC",
+    "japanese": "パソコン",
     "partOfSpeech": "noun"
   },
   {
@@ -9100,14 +11595,29 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "piccolo",
+    "japanese": "ピッコロ",
+    "partOfSpeech": "noun"
+  },
+  {
     "english": "pick",
     "japanese": "～を選ぶ",
     "partOfSpeech": "verb"
   },
   {
-    "english": "piccolo",
-    "japanese": "ピッコロ",
-    "partOfSpeech": "noun"
+    "english": "picked",
+    "japanese": "pickの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "picking",
+    "japanese": "pickの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "picks",
+    "japanese": "pickの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "picnic",
@@ -9190,6 +11700,21 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "pinned",
+    "japanese": "pinの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pinning",
+    "japanese": "pinの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pins",
+    "japanese": "pinの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "pipe",
     "japanese": "管, パイプ",
     "partOfSpeech": "noun"
@@ -9235,6 +11760,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "planned",
+    "japanese": "planの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "planning",
+    "japanese": "planの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "plans",
+    "japanese": "planの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "plant",
     "japanese": "植物",
     "partOfSpeech": "noun"
@@ -9265,6 +11805,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "played",
+    "japanese": "playの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "player",
     "japanese": "選手, 俳優",
     "partOfSpeech": "noun"
@@ -9278,6 +11823,16 @@
     "english": "playing",
     "japanese": "遊ぶこと",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "playing",
+    "japanese": "playの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "plays",
+    "japanese": "playの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "please",
@@ -9303,11 +11858,6 @@
     "english": "plus",
     "japanese": "有利な, プラスの",
     "partOfSpeech": "adjective"
-  },
-  {
-    "english": "p.m.",
-    "japanese": "午後",
-    "partOfSpeech": null
   },
   {
     "english": "pocket",
@@ -9340,6 +11890,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "pointed",
+    "japanese": "pointの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pointing",
+    "japanese": "pointの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "points",
+    "japanese": "pointの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "poison",
     "japanese": "毒",
     "partOfSpeech": "noun"
@@ -9347,6 +11912,21 @@
   {
     "english": "poison",
     "japanese": "～に毒を入れる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "poisoned",
+    "japanese": "poisonの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "poisoning",
+    "japanese": "poisonの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "poisons",
+    "japanese": "poisonの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -9372,6 +11952,21 @@
   {
     "english": "pollute",
     "japanese": "～を汚染する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "polluted",
+    "japanese": "polluteの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pollutes",
+    "japanese": "polluteの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "polluting",
+    "japanese": "polluteの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9455,9 +12050,24 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "posted",
+    "japanese": "postの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "poster",
     "japanese": "ポスター",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "posting",
+    "japanese": "postの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "posts",
+    "japanese": "postの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "pot",
@@ -9475,13 +12085,28 @@
     "partOfSpeech": "verb"
   },
   {
-    "english": "power",
-    "japanese": "権力, 力",
-    "partOfSpeech": "noun"
+    "english": "poured",
+    "japanese": "pourの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pouring",
+    "japanese": "pourの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pours",
+    "japanese": "pourの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "powder",
     "japanese": "粉",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "power",
+    "japanese": "権力, 力",
     "partOfSpeech": "noun"
   },
   {
@@ -9492,6 +12117,21 @@
   {
     "english": "practice",
     "japanese": "（～を）練習する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "practiced",
+    "japanese": "practiceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "practices",
+    "japanese": "practiceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "practicing",
+    "japanese": "practiceの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9510,6 +12150,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "preserved",
+    "japanese": "preserveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "preserves",
+    "japanese": "preserveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "preserving",
+    "japanese": "preserveの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "president",
     "japanese": "大統領",
     "partOfSpeech": "noun"
@@ -9523,6 +12178,21 @@
     "english": "press",
     "japanese": "報道機関",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "pressed",
+    "japanese": "pressの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "presses",
+    "japanese": "pressの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pressing",
+    "japanese": "pressの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "pretty",
@@ -9585,6 +12255,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "produced",
+    "japanese": "produceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "produces",
+    "japanese": "produceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "producing",
+    "japanese": "produceの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "product",
     "japanese": "製品, 生産物",
     "partOfSpeech": "noun"
@@ -9630,6 +12315,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "provided",
+    "japanese": "provideの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "provides",
+    "japanese": "provideの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "providing",
+    "japanese": "provideの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "public",
     "japanese": "公共の, 民衆の",
     "partOfSpeech": "adjective"
@@ -9647,6 +12347,21 @@
   {
     "english": "pull",
     "japanese": "～を引く",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pulled",
+    "japanese": "pullの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pulling",
+    "japanese": "pullの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pulls",
+    "japanese": "pullの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -9690,8 +12405,38 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "pushed",
+    "japanese": "pushの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pushes",
+    "japanese": "pushの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "pushing",
+    "japanese": "pushの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "put",
     "japanese": "～を置く, putの過去形・過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "put",
+    "japanese": "putの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "puts",
+    "japanese": "putの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "putting",
+    "japanese": "putの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9702,6 +12447,21 @@
   {
     "english": "puzzle",
     "japanese": "～の頭を悩ませる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "puzzled",
+    "japanese": "puzzleの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "puzzles",
+    "japanese": "puzzleの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "puzzling",
+    "japanese": "puzzleの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9765,18 +12525,33 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "quizzed",
+    "japanese": "quizの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "quizzes",
+    "japanese": "quizの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "quizzing",
+    "japanese": "quizの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "rabbit",
     "japanese": "ウサギ",
     "partOfSpeech": "noun"
   },
   {
-    "english": "race",
-    "japanese": "人種",
+    "english": "raccoon",
+    "japanese": "アライグマ",
     "partOfSpeech": "noun"
   },
   {
-    "english": "raccoon",
-    "japanese": "アライグマ",
+    "english": "race",
+    "japanese": "人種",
     "partOfSpeech": "noun"
   },
   {
@@ -9825,6 +12600,21 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "rained",
+    "japanese": "rainの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "raining",
+    "japanese": "rainの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "rains",
+    "japanese": "rainの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "rainy",
     "japanese": "雨の",
     "partOfSpeech": "adjective"
@@ -9865,6 +12655,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "read",
+    "japanese": "readの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "reader",
     "japanese": "読者",
     "partOfSpeech": "noun"
@@ -9873,6 +12668,16 @@
     "english": "reading",
     "japanese": "読書",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "reading",
+    "japanese": "readの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reads",
+    "japanese": "readの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "ready",
@@ -9892,6 +12697,21 @@
   {
     "english": "receive",
     "japanese": "～を受け取る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "received",
+    "japanese": "receiveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "receives",
+    "japanese": "receiveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "receiving",
+    "japanese": "receiveの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9925,13 +12745,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "recorded",
+    "japanese": "recordの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "recorder",
     "japanese": "リコーダー",
     "partOfSpeech": "noun"
   },
   {
+    "english": "recording",
+    "japanese": "recordの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "records",
+    "japanese": "recordの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "recover",
     "japanese": "回復する, 取り戻す",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recovered",
+    "japanese": "recoverの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recovering",
+    "japanese": "recoverの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recovers",
+    "japanese": "recoverの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -9942,6 +12792,21 @@
   {
     "english": "recycle",
     "japanese": "～を再利用する, 再生する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recycled",
+    "japanese": "recycleの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recycles",
+    "japanese": "recycleの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "recycling",
+    "japanese": "recycleの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9957,6 +12822,21 @@
   {
     "english": "reduce",
     "japanese": "～を減らす",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reduced",
+    "japanese": "reduceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reduces",
+    "japanese": "reduceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reducing",
+    "japanese": "reduceの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -9980,6 +12860,36 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "refereed",
+    "japanese": "refereeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refereeing",
+    "japanese": "refereeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "referees",
+    "japanese": "refereeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "referred",
+    "japanese": "referの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "referring",
+    "japanese": "referの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refers",
+    "japanese": "referの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "refill",
     "japanese": "つめかえ品",
     "partOfSpeech": "noun"
@@ -9987,6 +12897,21 @@
   {
     "english": "refill",
     "japanese": "～を再び満たす, つめかえる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refilled",
+    "japanese": "refillの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refilling",
+    "japanese": "refillの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "refills",
+    "japanese": "refillの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10008,6 +12933,21 @@
     "english": "regard",
     "japanese": "尊敬, よろしくというあいさつ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "regarded",
+    "japanese": "regardの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "regarding",
+    "japanese": "regardの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "regards",
+    "japanese": "regardの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "reggae",
@@ -10035,14 +12975,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "relaxed",
+    "japanese": "relaxの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "relaxes",
+    "japanese": "relaxの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "relaxing",
     "japanese": "くつろがせる, ゆったりさせる",
     "partOfSpeech": "adjective"
   },
   {
-    "english": "religion",
-    "japanese": "宗教",
-    "partOfSpeech": "noun"
+    "english": "relaxing",
+    "japanese": "relaxの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "relay",
@@ -10055,8 +13005,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "relayed",
+    "japanese": "relayの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "relaying",
+    "japanese": "relayの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "relays",
+    "japanese": "relayの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "religion",
+    "japanese": "宗教",
+    "partOfSpeech": "noun"
+  },
+  {
     "english": "remember",
     "japanese": "～を覚えている, ～を思い出す",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "remembered",
+    "japanese": "rememberの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "remembering",
+    "japanese": "rememberの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "remembers",
+    "japanese": "rememberの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10070,6 +13055,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "removed",
+    "japanese": "removeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "removes",
+    "japanese": "removeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "removing",
+    "japanese": "removeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "repair",
     "japanese": "～を修理する",
     "partOfSpeech": "verb"
@@ -10080,13 +13080,68 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "repaired",
+    "japanese": "repairの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "repairing",
+    "japanese": "repairの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "repairs",
+    "japanese": "repairの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "repeat",
     "japanese": "～を繰り返す",
     "partOfSpeech": "verb"
   },
   {
+    "english": "repeated",
+    "japanese": "repeatの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "repeating",
+    "japanese": "repeatの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "repeats",
+    "japanese": "repeatの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "replace",
     "japanese": "～を取り替える, ～の後を継ぐ",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replaced",
+    "japanese": "replaceの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replaces",
+    "japanese": "replaceの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replacing",
+    "japanese": "replaceの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replied",
+    "japanese": "replyの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "replies",
+    "japanese": "replyの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10100,6 +13155,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "replying",
+    "japanese": "replyの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "report",
     "japanese": "報告, 報道",
     "partOfSpeech": "noun"
@@ -10110,9 +13170,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "reported",
+    "japanese": "reportの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "reporter",
     "japanese": "レポーター",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "reporting",
+    "japanese": "reportの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reports",
+    "japanese": "reportの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "research",
@@ -10125,9 +13200,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "researched",
+    "japanese": "researchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "researcher",
     "japanese": "研究者, 調査員",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "researches",
+    "japanese": "researchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "researching",
+    "japanese": "researchの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "resource",
@@ -10137,6 +13227,21 @@
   {
     "english": "respect",
     "japanese": "～を尊敬する, 尊重する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "respected",
+    "japanese": "respectの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "respecting",
+    "japanese": "respectの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "respects",
+    "japanese": "respectの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10160,9 +13265,24 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "rested",
+    "japanese": "restの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "resting",
+    "japanese": "restの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "restroom",
     "japanese": "トイレ, 洗面所",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "rests",
+    "japanese": "restの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "result",
@@ -10172,6 +13292,21 @@
   {
     "english": "return",
     "japanese": "帰る, 戻る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "returned",
+    "japanese": "returnの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "returning",
+    "japanese": "returnの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "returns",
+    "japanese": "returnの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10187,6 +13322,21 @@
   {
     "english": "review",
     "japanese": "～を見直す, よく調べる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reviewed",
+    "japanese": "reviewの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reviewing",
+    "japanese": "reviewの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "reviews",
+    "japanese": "reviewの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10230,6 +13380,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "rides",
+    "japanese": "rideの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "riding",
+    "japanese": "rideの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "right",
     "japanese": "正しい, 右の",
     "partOfSpeech": "adjective"
@@ -10265,6 +13425,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "rises",
+    "japanese": "riseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "rising",
+    "japanese": "riseの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "river",
     "japanese": "川",
     "partOfSpeech": "noun"
@@ -10277,6 +13447,21 @@
   {
     "english": "roast",
     "japanese": "～を焼く, あぶる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "roasted",
+    "japanese": "roastの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "roasting",
+    "japanese": "roastの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "roasts",
+    "japanese": "roastの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10335,6 +13520,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "rose",
+    "japanese": "riseの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "rowboat",
     "japanese": "小舟, ボート",
     "partOfSpeech": "noun"
@@ -10370,9 +13560,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "run",
+    "japanese": "runの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "runner",
     "japanese": "走る人, ランナー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "running",
+    "japanese": "runの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "runs",
+    "japanese": "runの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "Russia",
@@ -10411,7 +13616,7 @@
   },
   {
     "english": "said",
-    "japanese": "sayの過去形・過去分詞",
+    "japanese": "sayの過去形・過去分詞 / sayの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -10430,14 +13635,29 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "sailed",
+    "japanese": "sailの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "sailing",
     "japanese": "ヨット競技",
     "partOfSpeech": "noun"
   },
   {
+    "english": "sailing",
+    "japanese": "sailの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "sailor",
     "japanese": "船員, 船乗り",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "sails",
+    "japanese": "sailの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "salad",
@@ -10515,6 +13735,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "sank",
+    "japanese": "sinkの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "Santa Claus",
     "japanese": "サンタクロース",
     "partOfSpeech": "noun"
@@ -10526,7 +13751,7 @@
   },
   {
     "english": "sat",
-    "japanese": "sitの過去形・過去分詞",
+    "japanese": "sitの過去形・過去分詞 / sitの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -10560,6 +13785,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "saved",
+    "japanese": "saveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "saves",
+    "japanese": "saveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "saving",
+    "japanese": "saveの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "saw",
     "japanese": "seeの過去形",
     "partOfSpeech": "verb"
@@ -10577,6 +13817,16 @@
   {
     "english": "say",
     "japanese": "（～を）言う, ～と書いてある",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "saying",
+    "japanese": "sayの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "says",
+    "japanese": "sayの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10650,11 +13900,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "english": "scrap",
-    "japanese": "切れはし, 廃棄物",
-    "partOfSpeech": "noun"
-  },
-  {
     "english": "score",
     "japanese": "得点",
     "partOfSpeech": "noun"
@@ -10667,6 +13912,11 @@
   {
     "english": "scorpion",
     "japanese": "サソリ",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "scrap",
+    "japanese": "切れはし, 廃棄物",
     "partOfSpeech": "noun"
   },
   {
@@ -10740,13 +13990,38 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "seeing",
+    "japanese": "seeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "seem",
     "japanese": "～のように見える",
     "partOfSpeech": "verb"
   },
   {
+    "english": "seemed",
+    "japanese": "seemの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "seeming",
+    "japanese": "seemの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "seems",
+    "japanese": "seemの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "seen",
     "japanese": "seeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sees",
+    "japanese": "seeの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10760,6 +14035,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "selected",
+    "japanese": "selectの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "selecting",
+    "japanese": "selectの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "selects",
+    "japanese": "selectの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "selfish",
     "japanese": "利己的な, わがままな",
     "partOfSpeech": "adjective"
@@ -10770,8 +14060,28 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "selling",
+    "japanese": "sellの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sells",
+    "japanese": "sellの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "send",
     "japanese": "～を送る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sending",
+    "japanese": "sendの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sends",
+    "japanese": "sendの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -10786,7 +14096,7 @@
   },
   {
     "english": "sent",
-    "japanese": "sendの過去形・過去分詞",
+    "japanese": "sendの過去形・過去分詞 / sendの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -10798,6 +14108,21 @@
     "english": "separate",
     "japanese": "離れた",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "separated",
+    "japanese": "separateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "separates",
+    "japanese": "separateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "separating",
+    "japanese": "separateの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "September",
@@ -10815,13 +14140,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "served",
+    "japanese": "serveの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "server",
     "japanese": "スプーン, ウェイター",
     "partOfSpeech": "noun"
   },
   {
+    "english": "serves",
+    "japanese": "serveの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "serving",
+    "japanese": "serveの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "set",
     "japanese": "～を置く",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "set",
+    "japanese": "setの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sets",
+    "japanese": "setの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "setting",
+    "japanese": "setの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -10892,6 +14247,16 @@
   {
     "english": "shaken",
     "japanese": "shakeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shakes",
+    "japanese": "shakeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shaking",
+    "japanese": "shakeの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -10985,9 +14350,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "shocked",
+    "japanese": "shockの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "shocking",
     "japanese": "衝撃的な",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "shocking",
+    "japanese": "shockの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shocks",
+    "japanese": "shockの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "shoe",
@@ -11013,6 +14393,16 @@
     "english": "shoot",
     "japanese": "新芽",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "shooting",
+    "japanese": "shootの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shoots",
+    "japanese": "shootの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "shop",
@@ -11051,7 +14441,7 @@
   },
   {
     "english": "shot",
-    "japanese": "shootの過去形・過去分詞",
+    "japanese": "shootの過去形・過去分詞 / shootの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -11070,6 +14460,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "shouted",
+    "japanese": "shoutの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shouting",
+    "japanese": "shoutの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shouts",
+    "japanese": "shoutの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "shovel",
     "japanese": "シャベル",
     "partOfSpeech": "noun"
@@ -11085,13 +14490,28 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "showed",
+    "japanese": "showの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "shower",
     "japanese": "シャワー",
     "partOfSpeech": "noun"
   },
   {
+    "english": "showing",
+    "japanese": "showの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "shown",
     "japanese": "showの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shows",
+    "japanese": "showの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -11115,9 +14535,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "shut",
+    "japanese": "shutの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "shuts",
+    "japanese": "shutの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "shutter",
     "japanese": "雨戸, （商店などの）シャッター",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "shutting",
+    "japanese": "shutの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "shuttlecock",
@@ -11220,9 +14655,19 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "singing",
+    "japanese": "singの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "single",
     "japanese": "たった1つ［1人］の",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "sings",
+    "japanese": "singの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "sink",
@@ -11232,6 +14677,16 @@
   {
     "english": "sink",
     "japanese": "沈む",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sinking",
+    "japanese": "sinkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sinks",
+    "japanese": "sinkの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -11253,6 +14708,16 @@
     "english": "site",
     "japanese": "敷地, 場所",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "sits",
+    "japanese": "sitの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sitting",
+    "japanese": "sitの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "six",
@@ -11330,9 +14795,19 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "skated",
+    "japanese": "skateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "skater",
     "japanese": "スケートをする人, スケーター",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "skates",
+    "japanese": "skateの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "skating",
@@ -11340,8 +14815,18 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "skating",
+    "japanese": "skateの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "ski",
     "japanese": "スキーですべる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skied",
+    "japanese": "skiの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -11353,6 +14838,11 @@
     "english": "skiing",
     "japanese": "スキー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "skiing",
+    "japanese": "skiの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "skill",
@@ -11370,14 +14860,49 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "skinned",
+    "japanese": "skinの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skinning",
+    "japanese": "skinの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skins",
+    "japanese": "skinの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "skip",
     "japanese": "跳びはねる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skipped",
+    "japanese": "skipの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skipping",
+    "japanese": "skipの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "skips",
+    "japanese": "skipの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
     "english": "skirt",
     "japanese": "スカート",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "skis",
+    "japanese": "skiの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "sky",
@@ -11395,13 +14920,28 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "sleeping",
+    "japanese": "sleepの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sleeps",
+    "japanese": "sleepの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "sleepy",
     "japanese": "眠い",
     "partOfSpeech": "adjective"
   },
   {
     "english": "slept",
-    "japanese": "sleepの過去形・過去分詞",
+    "japanese": "sleepの過去形・過去分詞 / sleepの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "slid",
+    "japanese": "slideの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -11413,6 +14953,16 @@
     "english": "slide",
     "japanese": "すべること, 低下",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "slides",
+    "japanese": "slideの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sliding",
+    "japanese": "slideの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "slim",
@@ -11450,6 +15000,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "slurped",
+    "japanese": "slurpの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "slurping",
+    "japanese": "slurpの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "slurps",
+    "japanese": "slurpの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "small",
     "japanese": "小さい",
     "partOfSpeech": "adjective"
@@ -11470,6 +15035,26 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "smelled",
+    "japanese": "smellの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smelling",
+    "japanese": "smellの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smells",
+    "japanese": "smellの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smelt",
+    "japanese": "smellの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "smile",
     "japanese": "ほほえむ",
     "partOfSpeech": "verb"
@@ -11478,6 +15063,21 @@
     "english": "smile",
     "japanese": "ほほえみ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "smiled",
+    "japanese": "smileの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smiles",
+    "japanese": "smileの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smiling",
+    "japanese": "smileの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "smoke",
@@ -11490,6 +15090,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "smoked",
+    "japanese": "smokeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "smokes",
+    "japanese": "smokeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "smoking",
     "japanese": "喫煙, タバコを吸うこと",
     "partOfSpeech": "noun"
@@ -11498,6 +15108,11 @@
     "english": "smoking",
     "japanese": "喫煙の",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "smoking",
+    "japanese": "smokeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "snack",
@@ -11550,14 +15165,44 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "snowboarded",
+    "japanese": "snowboardの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "snowboarding",
+    "japanese": "snowboardの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "snowboards",
+    "japanese": "snowboardの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "snowed",
+    "japanese": "snowの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "snowflake",
     "japanese": "雪のひとひら, 雪片",
     "partOfSpeech": "noun"
   },
   {
+    "english": "snowing",
+    "japanese": "snowの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "snowman",
     "japanese": "雪だるま",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "snows",
+    "japanese": "snowの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "snowy",
@@ -11577,6 +15222,21 @@
   {
     "english": "soak",
     "japanese": "つかる, ～にひたす",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "soaked",
+    "japanese": "soakの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "soaking",
+    "japanese": "soakの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "soaks",
+    "japanese": "soakの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -11621,7 +15281,7 @@
   },
   {
     "english": "sold",
-    "japanese": "sellの過去形・過去分詞",
+    "japanese": "sellの過去形・過去分詞 / sellの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -11702,6 +15362,21 @@
   {
     "english": "sound",
     "japanese": "（～に）聞こえる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sounded",
+    "japanese": "soundの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sounding",
+    "japanese": "soundの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "sounds",
+    "japanese": "soundの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -11795,6 +15470,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "speaking",
+    "japanese": "speakの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "speaks",
+    "japanese": "speakの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "special",
     "japanese": "特別な, 大事な",
     "partOfSpeech": "adjective"
@@ -11825,13 +15510,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "spelled",
+    "japanese": "spellの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spelling",
+    "japanese": "spellの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spells",
+    "japanese": "spellの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spelt",
+    "japanese": "spellの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "spend",
     "japanese": "（お金を）使う, （時間）を過ごす",
     "partOfSpeech": "verb"
   },
   {
+    "english": "spending",
+    "japanese": "spendの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spends",
+    "japanese": "spendの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "spent",
-    "japanese": "spendの過去形・過去分詞",
+    "japanese": "spendの過去形・過去分詞 / spendの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -11865,6 +15580,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "spinning",
+    "japanese": "spinの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spins",
+    "japanese": "spinの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "spiral",
     "japanese": "らせん状の",
     "partOfSpeech": "adjective"
@@ -11888,6 +15613,21 @@
     "english": "splash",
     "japanese": "はね, バシャンという音",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "splashed",
+    "japanese": "splashの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "splashes",
+    "japanese": "splashの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "splashing",
+    "japanese": "splashの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "spoke",
@@ -11925,6 +15665,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "spots",
+    "japanese": "spotの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spotted",
+    "japanese": "spotの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spotting",
+    "japanese": "spotの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "spread",
     "japanese": "～を広げる, 広がる",
     "partOfSpeech": "verb"
@@ -11935,9 +15690,29 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "spread",
+    "japanese": "spreadの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spreading",
+    "japanese": "spreadの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "spreads",
+    "japanese": "spreadの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "spring",
     "japanese": "春",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "spun",
+    "japanese": "spinの過去形、過去分詞",
+    "partOfSpeech": "verb"
   },
   {
     "english": "square",
@@ -11985,6 +15760,16 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "standing",
+    "japanese": "standの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stands",
+    "japanese": "standの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "star",
     "japanese": "星",
     "partOfSpeech": "noun"
@@ -12000,6 +15785,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "started",
+    "japanese": "startの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "starting",
+    "japanese": "startの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "starts",
+    "japanese": "startの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "state",
     "japanese": "状態, 国",
     "partOfSpeech": "noun"
@@ -12007,6 +15807,21 @@
   {
     "english": "state",
     "japanese": "～を述べる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stated",
+    "japanese": "stateの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "states",
+    "japanese": "stateの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stating",
+    "japanese": "stateの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -12030,6 +15845,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "stayed",
+    "japanese": "stayの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "staying",
+    "japanese": "stayの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stays",
+    "japanese": "stayの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "steak",
     "japanese": "ステーキ",
     "partOfSpeech": "noun"
@@ -12047,6 +15877,21 @@
   {
     "english": "step",
     "japanese": "（一歩）進む",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stepped",
+    "japanese": "stepの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stepping",
+    "japanese": "stepの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "steps",
+    "japanese": "stepの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -12086,7 +15931,7 @@
   },
   {
     "english": "stood",
-    "japanese": "standの過去形・過去分詞",
+    "japanese": "standの過去形・過去分詞 / standの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -12103,6 +15948,21 @@
     "english": "stop",
     "japanese": "停留所",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "stopped",
+    "japanese": "stopの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stopping",
+    "japanese": "stopの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stops",
+    "japanese": "stopの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "store",
@@ -12170,6 +16030,26 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "stretched",
+    "japanese": "stretchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stretches",
+    "japanese": "stretchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stretching",
+    "japanese": "stretchの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "stricken",
+    "japanese": "strikeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "strict",
     "japanese": "厳しい, 厳密な",
     "partOfSpeech": "adjective"
@@ -12185,6 +16065,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "strikes",
+    "japanese": "strikeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "striking",
+    "japanese": "strikeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "stroller",
     "japanese": "ぶらぶら歩く人, ベビーカー",
     "partOfSpeech": "noun"
@@ -12195,9 +16085,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "struck",
+    "japanese": "strikeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "student",
     "japanese": "生徒, 学生",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "studied",
+    "japanese": "studyの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "studies",
+    "japanese": "studyの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "studio",
@@ -12207,6 +16112,11 @@
   {
     "english": "study",
     "japanese": "（～を）勉強する, （～を）研究する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "studying",
+    "japanese": "studyの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -12245,9 +16155,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "suggested",
+    "japanese": "suggestの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "suggesting",
+    "japanese": "suggestの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "suggestion",
     "japanese": "提案",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "suggests",
+    "japanese": "suggestの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "suit",
@@ -12257,6 +16182,21 @@
   {
     "english": "suit",
     "japanese": "～に好都合である, 似合う",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "suited",
+    "japanese": "suitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "suiting",
+    "japanese": "suitの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "suits",
+    "japanese": "suitの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -12295,6 +16235,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "sunk",
+    "japanese": "sinkの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "sunny",
     "japanese": "日当たりのよい",
     "partOfSpeech": "adjective"
@@ -12325,6 +16270,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "supplied",
+    "japanese": "supplyの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "supplies",
+    "japanese": "supplyの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "supply",
     "japanese": "供給, 蓄え",
     "partOfSpeech": "noun"
@@ -12332,6 +16287,11 @@
   {
     "english": "supply",
     "japanese": "～を供給する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "supplying",
+    "japanese": "supplyの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -12355,6 +16315,11 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "surfed",
+    "japanese": "surfの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "surfer",
     "japanese": "サーファー, 波乗りをする人",
     "partOfSpeech": "noun"
@@ -12363,6 +16328,16 @@
     "english": "surfing",
     "japanese": "サーフィン",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "surfing",
+    "japanese": "surfの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "surfs",
+    "japanese": "surfの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "surprise",
@@ -12380,9 +16355,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "surprised",
+    "japanese": "surpriseの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "surprises",
+    "japanese": "surpriseの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "surprising",
     "japanese": "驚くべき",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "surprising",
+    "japanese": "surpriseの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "sushi",
@@ -12455,6 +16445,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "swimming",
+    "japanese": "swimの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "swims",
+    "japanese": "swimの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "swimsuit",
     "japanese": "水着",
     "partOfSpeech": "noun"
@@ -12467,6 +16467,21 @@
   {
     "english": "switch",
     "japanese": "～を変える, スイッチを入れる",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "switched",
+    "japanese": "switchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "switches",
+    "japanese": "switchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "switching",
+    "japanese": "switchの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -12487,6 +16502,11 @@
   {
     "english": "syrup",
     "japanese": "シロップ",
+    "partOfSpeech": "noun"
+  },
+  {
+    "english": "T-shirt",
+    "japanese": "Tシャツ",
     "partOfSpeech": "noun"
   },
   {
@@ -12530,8 +16550,33 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "takes",
+    "japanese": "takeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "taking",
+    "japanese": "takeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "talk",
     "japanese": "話す",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "talked",
+    "japanese": "talkの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "talking",
+    "japanese": "talkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "talks",
+    "japanese": "talkの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -12565,6 +16610,26 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "tasted",
+    "japanese": "tasteの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tastes",
+    "japanese": "tasteの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tasting",
+    "japanese": "tasteの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "taught",
+    "japanese": "teachの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "taxi",
     "japanese": "タクシー",
     "partOfSpeech": "noun"
@@ -12583,6 +16648,16 @@
     "english": "teacher",
     "japanese": "先生, 教師",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "teaches",
+    "japanese": "teachの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "teaching",
+    "japanese": "teachの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "team",
@@ -12605,9 +16680,19 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "tearing",
+    "japanese": "tearの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "tearoom",
     "japanese": "喫茶店",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "tears",
+    "japanese": "tearの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "technology",
@@ -12632,6 +16717,16 @@
   {
     "english": "tell",
     "japanese": "～を話す, ～を教える",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "telling",
+    "japanese": "tellの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tells",
+    "japanese": "tellの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -12713,6 +16808,21 @@
     "english": "thank",
     "japanese": "感謝",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "thanked",
+    "japanese": "thankの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "thanking",
+    "japanese": "thankの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "thanks",
+    "japanese": "thankの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "that",
@@ -12802,6 +16912,16 @@
   {
     "english": "think",
     "japanese": "～と思う, 考える",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "thinking",
+    "japanese": "thinkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "thinks",
+    "japanese": "thinkの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -12896,7 +17016,7 @@
   },
   {
     "english": "thought",
-    "japanese": "thinkの過去形, 過去分詞",
+    "japanese": "thinkの過去形, 過去分詞 / thinkの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -12940,8 +17060,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "throwing",
+    "japanese": "throwの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "thrown",
     "japanese": "throwの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "throws",
+    "japanese": "throwの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -13066,7 +17196,7 @@
   },
   {
     "english": "told",
-    "japanese": "tellの過去形, 過去分詞",
+    "japanese": "tellの過去形, 過去分詞 / tellの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -13145,6 +17275,16 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "tore",
+    "japanese": "tearの過去形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "torn",
+    "japanese": "tearの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "tortilla",
     "japanese": "トルティーヤ",
     "partOfSpeech": "noun"
@@ -13160,9 +17300,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "touched",
+    "japanese": "touchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "touches",
+    "japanese": "touchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "touching",
     "japanese": "胸を打つ, 感動的な",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "touching",
+    "japanese": "touchの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "tour",
@@ -13197,6 +17352,21 @@
   {
     "english": "tower",
     "japanese": "高くそびえ立つ",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "towered",
+    "japanese": "towerの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "towering",
+    "japanese": "towerの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "towers",
+    "japanese": "towerの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -13250,9 +17420,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "trained",
+    "japanese": "trainの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "trainer",
     "japanese": "トレーナー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "training",
+    "japanese": "trainの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "trains",
+    "japanese": "trainの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "trampoline",
@@ -13280,6 +17465,31 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "traveled",
+    "japanese": "travelの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "traveling",
+    "japanese": "travelの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "travelled",
+    "japanese": "travelの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "travelling",
+    "japanese": "travelの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "travels",
+    "japanese": "travelの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "treasure",
     "japanese": "財宝, 宝物",
     "partOfSpeech": "noun"
@@ -13293,6 +17503,21 @@
     "english": "treat",
     "japanese": "もてなし, 楽しみ",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "treated",
+    "japanese": "treatの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "treating",
+    "japanese": "treatの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "treats",
+    "japanese": "treatの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "tree",
@@ -13325,6 +17550,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "tried",
+    "japanese": "tryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tries",
+    "japanese": "tryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "trip",
     "japanese": "旅行",
     "partOfSpeech": "noun"
@@ -13337,6 +17572,21 @@
   {
     "english": "triple",
     "japanese": "3倍にする",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tripled",
+    "japanese": "tripleの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "triples",
+    "japanese": "tripleの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tripling",
+    "japanese": "tripleの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -13380,6 +17630,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "trusted",
+    "japanese": "trustの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "trusting",
+    "japanese": "trustの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "trusts",
+    "japanese": "trustの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "truth",
     "japanese": "真実, ほんとうのこと",
     "partOfSpeech": "noun"
@@ -13390,9 +17655,9 @@
     "partOfSpeech": "verb"
   },
   {
-    "english": "T-shirt",
-    "japanese": "Tシャツ",
-    "partOfSpeech": "noun"
+    "english": "trying",
+    "japanese": "tryの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "tuba",
@@ -13425,6 +17690,31 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "tunneled",
+    "japanese": "tunnelの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tunneling",
+    "japanese": "tunnelの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tunnelled",
+    "japanese": "tunnelの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tunnelling",
+    "japanese": "tunnelの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "tunnels",
+    "japanese": "tunnelの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "turkey",
     "japanese": "シチメンチョウ",
     "partOfSpeech": "noun"
@@ -13438,6 +17728,21 @@
     "english": "turn",
     "japanese": "順番",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "turned",
+    "japanese": "turnの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "turning",
+    "japanese": "turnの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "turns",
+    "japanese": "turnの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "turtle",
@@ -13580,8 +17885,18 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "understanding",
+    "japanese": "understandの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "understands",
+    "japanese": "understandの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "understood",
-    "japanese": "understandの過去形, 過去分詞",
+    "japanese": "understandの過去形, 過去分詞 / understandの過去形、過去分詞",
     "partOfSpeech": "verb"
   },
   {
@@ -13660,6 +17975,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "uploaded",
+    "japanese": "uploadの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "uploading",
+    "japanese": "uploadの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "uploads",
+    "japanese": "uploadの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "upset",
     "japanese": "～を動揺させる",
     "partOfSpeech": "verb"
@@ -13670,9 +18000,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "upset",
+    "japanese": "upsetの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "upsets",
+    "japanese": "upsetの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "upsetting",
     "japanese": "動揺させるような",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "upsetting",
+    "japanese": "upsetの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "upstairs",
@@ -13700,9 +18045,24 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "used",
+    "japanese": "useの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "useful",
     "japanese": "役に立つ",
     "partOfSpeech": "adjective"
+  },
+  {
+    "english": "uses",
+    "japanese": "useの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "using",
+    "japanese": "useの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "usually",
@@ -13760,9 +18120,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "vended",
+    "japanese": "vendの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "vending",
+    "japanese": "vendの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "vendor",
     "japanese": "物売り, 行商人",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "vends",
+    "japanese": "vendの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "Venus",
@@ -13815,6 +18190,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "viewed",
+    "japanese": "viewの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "viewing",
+    "japanese": "viewの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "views",
+    "japanese": "viewの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "village",
     "japanese": "村",
     "partOfSpeech": "noun"
@@ -13860,9 +18250,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "visited",
+    "japanese": "visitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "visiting",
+    "japanese": "visitの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "visitor",
     "japanese": "訪問客, 観光客",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "visits",
+    "japanese": "visitの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "Vivian",
@@ -13895,13 +18300,43 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "waited",
+    "japanese": "waitの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "waiting",
+    "japanese": "waitの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "waitperson",
     "japanese": "給仕人",
     "partOfSpeech": "noun"
   },
   {
+    "english": "waits",
+    "japanese": "waitの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "wake",
     "japanese": "目をさます",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "waked",
+    "japanese": "wakeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wakes",
+    "japanese": "wakeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "waking",
+    "japanese": "wakeの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -13913,6 +18348,21 @@
     "english": "walk",
     "japanese": "散歩",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "walked",
+    "japanese": "walkの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "walking",
+    "japanese": "walkの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "walks",
+    "japanese": "walkの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "wall",
@@ -13935,6 +18385,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "wanted",
+    "japanese": "wantの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wanting",
+    "japanese": "wantの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wants",
+    "japanese": "wantの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "war",
     "japanese": "戦争",
     "partOfSpeech": "noun"
@@ -13946,7 +18411,7 @@
   },
   {
     "english": "was",
-    "japanese": "am, isの過去形",
+    "japanese": "am, isの過去形 / beの過去形",
     "partOfSpeech": "verb"
   },
   {
@@ -13965,9 +18430,24 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "washed",
+    "japanese": "washの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "washes",
+    "japanese": "washの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "washing",
     "japanese": "洗たく物, 洗たく",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "washing",
+    "japanese": "washの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "washroom",
@@ -13995,8 +18475,38 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "wasted",
+    "japanese": "wasteの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wastes",
+    "japanese": "wasteの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wasting",
+    "japanese": "wasteの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "watch",
     "japanese": "～を注意して見る",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "watched",
+    "japanese": "watchの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "watches",
+    "japanese": "watchの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "watching",
+    "japanese": "watchの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -14037,6 +18547,16 @@
   {
     "english": "wear",
     "japanese": "～を身につけている",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wearing",
+    "japanese": "wearの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wears",
+    "japanese": "wearの三人称単数現在形",
     "partOfSpeech": "verb"
   },
   {
@@ -14105,6 +18625,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "welcomed",
+    "japanese": "welcomeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "welcomes",
+    "japanese": "welcomeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "welcoming",
+    "japanese": "welcomeの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "well",
     "japanese": "上手に, よく",
     "partOfSpeech": "adverb"
@@ -14126,7 +18661,7 @@
   },
   {
     "english": "were",
-    "japanese": "areの過去形",
+    "japanese": "areの過去形 / beの過去形",
     "partOfSpeech": "verb"
   },
   {
@@ -14305,6 +18840,16 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "winning",
+    "japanese": "winの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wins",
+    "japanese": "winの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "winter",
     "japanese": "冬",
     "partOfSpeech": "noun"
@@ -14315,9 +18860,24 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "wiped",
+    "japanese": "wipeの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "wiper",
     "japanese": "ワイパー",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "wipes",
+    "japanese": "wipeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wiping",
+    "japanese": "wipeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "wish",
@@ -14327,6 +18887,21 @@
   {
     "english": "wish",
     "japanese": "（～を）願う, 望む",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wished",
+    "japanese": "wishの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wishes",
+    "japanese": "wishの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wishing",
+    "japanese": "wishの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -14345,6 +18920,11 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "woken",
+    "japanese": "wakeの過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "wolf",
     "japanese": "オオカミ",
     "partOfSpeech": "noun"
@@ -14358,6 +18938,11 @@
     "english": "women",
     "japanese": "womanの複数形",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "won",
+    "japanese": "winの過去形、過去分詞",
+    "partOfSpeech": "verb"
   },
   {
     "english": "wonderful",
@@ -14405,9 +18990,24 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "worked",
+    "japanese": "workの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "worker",
     "japanese": "働く人",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "working",
+    "japanese": "workの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "works",
+    "japanese": "workの三人称単数現在形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "world",
@@ -14440,8 +19040,23 @@
     "partOfSpeech": "adjective"
   },
   {
+    "english": "worried",
+    "japanese": "worryの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "worries",
+    "japanese": "worryの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "worry",
     "japanese": "心配する",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "worrying",
+    "japanese": "worryの-ing形",
     "partOfSpeech": "verb"
   },
   {
@@ -14485,6 +19100,21 @@
     "partOfSpeech": "verb"
   },
   {
+    "english": "wrinkled",
+    "japanese": "wrinkleの過去形、過去分詞",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wrinkles",
+    "japanese": "wrinkleの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
+    "english": "wrinkling",
+    "japanese": "wrinkleの-ing形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "wrist",
     "japanese": "手首",
     "partOfSpeech": "noun"
@@ -14500,9 +19130,19 @@
     "partOfSpeech": "noun"
   },
   {
+    "english": "writes",
+    "japanese": "writeの三人称単数現在形",
+    "partOfSpeech": "verb"
+  },
+  {
     "english": "writing",
     "japanese": "書かれたもの, 著作",
     "partOfSpeech": "noun"
+  },
+  {
+    "english": "writing",
+    "japanese": "writeの-ing形",
+    "partOfSpeech": "verb"
   },
   {
     "english": "written",

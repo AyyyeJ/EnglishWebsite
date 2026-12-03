@@ -331,7 +331,8 @@
 #result-popup {
     width: 90%;
     max-width: 380px;
-    max-height: 90vh;
+    max-height: 85vh;
+    overflow-y: auto;
 
     padding: 25px;
 
@@ -400,6 +401,41 @@
 
 
 /* Statistics */
+
+/* Statistics Mode Selection */
+
+.stats-mode-selector {
+    display: flex;
+    gap: 5px;
+    margin: 15px 0;
+}
+
+.stats-mode-button {
+    flex: 1;
+    padding: 8px 5px;
+
+    border: 1px solid var(--navigation-color);
+    border-radius: 6px;
+
+    background-color: var(--button-color);
+    color: black;
+
+    font-family: inherit;
+    font-size: clamp(0.75rem, 2.5vw, 1rem);
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.stats-mode-button.active {
+    background-color: var(--navigation-color);
+    color: white;
+}
+
+.stats-mode-button:not(.active):hover {
+    background-color: var(--card-color);
+}
 
 .result-stats {
     display: flex;
@@ -504,6 +540,7 @@
     background-color: transparent;
     font-size: 1.5rem;
 }
+
 .instruction-text {
     margin-bottom: 20px;
 }
@@ -517,6 +554,7 @@
     font-size: 0.85em;
 
 }
+
 /* Instruction example tiles */
 .example-row {
     display: flex;
@@ -550,6 +588,159 @@
     background-color: #787C7E;
     color: white;
 }
+
+/* Statistics Button */
+#stats-button {
+    position: absolute;
+    top: 15px;
+    right: 60px;
+
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    min-height: 35px;
+    aspect-ratio: 1 / 1;
+
+    padding: 0;
+    border: 2px solid var(--navigation-color);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--navigation-color);
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Statistics Popup */
+#stats-dialog,
+#result-popup .japanese {
+    width: 90%;
+    max-width: 450px;
+    max-height: 85dvh;
+    overflow-y: auto;
+
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 12px;
+
+    background-color: var(--background-color);
+    color: black;
+    text-align: center;
+}
+
+#stats-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#close-stats {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 30px;
+    height: 30px;
+    padding: 0;
+
+    border: none;
+    background-color: transparent;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#close-stats-bottom {
+    margin-top: 20px;
+}
+
+/* Overall Statistics */
+.stats-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+
+    margin: 20px 0;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item h2 {
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    color: black;
+    margin: 0;
+}
+
+.stat-item p {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+#stats-dialog .japanese {
+    font-size: 0.7rem;
+    color: #555;
+    margin-top: 3px;
+}
+
+/* Guess Distribution Chart */
+#guess-distribution,
+#result-guess-distribution {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    margin-top: 15px;
+}
+
+.distribution-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.distribution-label {
+    width: 20px;
+    flex-shrink: 0;
+    font-weight: bold;
+}
+
+.distribution-track {
+    flex: 1;
+    min-width: 0;
+}
+
+.distribution-bar {
+    min-width: 24px;
+    min-height: 25px;
+    padding: 3px 8px;
+
+    background-color: #6AAA64;
+    color: white;
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    font-weight: bold;
+    transition: width 0.3s ease;
+}
+
+.distribution-bar.highlight {
+    background-color: #6AAA64;
+}
+
+.distribution-bar.normal {
+    background-color: #787C7E;
+}
+
+.distribution-bar.empty {
+    background-color: #787C7E;
+}
+
 
 /* =========================
    Mobile Support
@@ -611,5 +802,9 @@
     #game-message {
         font-size: 0.9rem;
         margin: 5px auto;
+    }
+
+    #stats-button {
+        left: 20px;
     }
 }

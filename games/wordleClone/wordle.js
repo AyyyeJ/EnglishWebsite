@@ -17,37 +17,54 @@ const resultIcon = document.getElementById("result-icon");
 const resultTitle = document.getElementById("result-title");
 const resultMessage = document.getElementById("result-message");
 const resultWord = document.getElementById("result-word");
-const resultGuesses = document.getElementById("result-guesses");
+
 const helpButton = document.getElementById("help-button");
 const helpDialog = document.getElementById("help-dialog");
 const closeHelp = document.getElementById("close-help");
 const closeHelpBottom = document.getElementById("close-help-bottom");
+const statsButton = document.getElementById("stats-button");
+const statsDialog = document.getElementById("stats-dialog");
+const closeStats = document.getElementById("close-stats");
+const closeStatsBottom = document.getElementById("close-stats-bottom");
 
+
+
+const modeDescription =
+    document.getElementById("mode-description");
 
 // =========================
 // Game Variables
 // =========================
 
-let vocabulary = [];
+let vocabulary1 = [];
 let wordleWords = [];
 let vocabDictionary = new Set();
-let allVocabDictionary = new Set();
+
 
 let randomWord = "";
 let currentGuess = "";
-
+let gameMode = "daily";
+let dailyDate = "";
 let currentRow = 0;
 let gameOver = true;
-
+let submittedGuesses = [];
 let isAnimating = false;
-let statistics = {
-    gamesPlayed: 0,
-    gamesWon: 0,
-    gamesLost: 0,
-    currentStreak: 0,
-    bestStreak: 0,
-    guessDistribution: [0, 0, 0, 0, 0, 0]
-};
+function createEmptyStatistics() {
+
+    return {
+        gamesPlayed: 0,
+        gamesWon: 0,
+        gamesLost: 0,
+        currentStreak: 0,
+        bestStreak: 0,
+        guessDistribution: [0, 0, 0, 0, 0, 0],
+        lastPlayedDate: "",
+        lastWinDate: ""
+    };
+}
+
+let dailyStatistics = createEmptyStatistics();
+let unlimitedStatistics = createEmptyStatistics();
 
 // =========================
 // HTML Elements
@@ -58,6 +75,11 @@ const keyboard = document.getElementById("keyboard");
 const message = document.getElementById("game-message");
 const meaning = document.getElementById("word-meaning");
 const restartButton = document.getElementById("restart-button");
+const statsDailyButton =
+    document.getElementById("stats-daily-button");
+
+const statsUnlimitedButton =
+    document.getElementById("stats-unlimited-button");
 
 
 // =========================
@@ -148,7 +170,7 @@ async function fetchWithProgress(url, label) {
 async function loadDictionary() {
 
     const dictionary = await fetchWithProgress(
-        "../../dictionary_5_letters.json",
+        "../../dictionaries/dictionary_5_letters.json",
         "Loading dictionary"
     );
 
@@ -166,13 +188,13 @@ async function loadDictionary() {
 
 async function loadVocabulary() {
 
-    vocabulary = await fetchWithProgress(
-        "../../vista1_words.json",
+    vocabulary1 = await fetchWithProgress(
+        "../../dictionaries/vista1_words.json",
         "Loading vocabulary"
     );
 
     wordleWords = [...new Set(
-        vocabulary
+        vocabulary1
             .map(word => word.english.trim().toLowerCase())
             .filter(word => /^[a-z]{5}$/.test(word))
     )];
@@ -180,8 +202,16 @@ async function loadVocabulary() {
     if (wordleWords.length === 0) {
         throw new Error("No five-letter words found.");
     }
-
-    startGame();
+        console.log(
+        "Vista 1 loaded:",
+        vocabulary1.length,
+        "words"
+    );
+        console.log(
+        "Possible words loaded:",
+        wordleWords.length,
+        "words"
+    );
 }
 
 // =========================
@@ -212,9 +242,102 @@ function getRandomWord() {
     ];
 
     // Uncomment for testing:
-    console.log(randomWord);
+    //console.log(randomWord);
+}
+// =========================
+// Daily Challenge
+// =========================
+
+function getTodayDate() {
+
+    const formatter = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Tokyo",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+    });
+
+    const parts = formatter.formatToParts(new Date());
+
+    const year = parts.find(p => p.type === "year").value;
+    const month = parts.find(p => p.type === "month").value;
+    const day = parts.find(p => p.type === "day").value;
+
+    return `${year}-${month}-${day}`;
 }
 
+function getPreviousDate(date = getTodayDate()) {
+
+    const previousDate = new Date(
+        `${date}T00:00:00Z`
+    );
+
+    previousDate.setUTCDate(
+        previousDate.getUTCDate() - 1
+    );
+
+    return previousDate.toISOString().slice(0, 10);
+}
+
+function getDailyWord(date = getTodayDate()) {
+
+    // Convert the date into a numerical seed
+    let seed = 2166136261;
+
+    for (let i = 0; i < date.length; i++) {
+        seed ^= date.charCodeAt(i);
+        seed = Math.imul(seed, 16777619);
+    }
+
+    // Mix the seed to improve randomness
+    seed ^= seed >>> 16;
+    seed = Math.imul(seed, 0x85ebca6b);
+    seed ^= seed >>> 13;
+    seed = Math.imul(seed, 0xc2b2ae35);
+    seed ^= seed >>> 16;
+
+    // Convert to an unsigned integer
+    seed = seed >>> 0;
+
+    // Keep the vocabulary order consistent
+    const sortedWords = [...wordleWords].sort();
+
+    // Select the daily word
+    const index = seed % sortedWords.length;
+
+    return sortedWords[index];
+}
+
+// =========================
+// Game Mode Selection
+// =========================
+
+function updateModeDisplay() {
+
+    if (gameMode === "daily") {
+
+        modeDescription.textContent = "Daily Challenge";
+
+    } else {
+
+        modeDescription.textContent = "Unlimited Practice";
+    }
+}
+function determineGameMode() {
+
+    if (hasCompletedDailyChallenge()) {
+
+        gameMode = "unlimited";
+
+    } else {
+
+        gameMode = "daily";
+    }
+
+    dailyDate = getTodayDate();
+
+    updateModeDisplay();
+}
 
 // =========================
 // Create Game Board
@@ -306,17 +429,44 @@ function startGame() {
 
     currentGuess = "";
     currentRow = 0;
+    submittedGuesses = [];
     gameOver = false;
     isAnimating = false;
 
     message.textContent = "";
     meaning.textContent = "";
 
-    getRandomWord();
+    if (gameMode === "daily") {
+
+        randomWord = getDailyWord(dailyDate);
+
+    } else {
+
+        getRandomWord();
+    }
+
+    updateModeDisplay();
     createBoard();
     createKeyboard();
+    saveGame();
 }
+function playAgain() {
 
+    if (isAnimating || !gameOver) return;
+
+    if (resultPopup.open) {
+
+        resultPopup.close();
+    }
+
+    determineGameMode();
+
+    // Resume an unfinished game if one exists
+    if (!loadGame()) {
+
+        startGame();
+    }
+}
 // =========================
 // Handle Keyboard Input
 // =========================
@@ -358,6 +508,8 @@ function addLetter(letter) {
     tile.classList.remove("bounce");
     void tile.offsetWidth;
     tile.classList.add("bounce");
+
+    saveGame();
 }
 
 
@@ -371,6 +523,8 @@ function deleteLetter() {
 
     updateBoard();
     message.textContent = "";
+
+    saveGame();
 }
 
 
@@ -481,6 +635,39 @@ function updateKeyboard(letter, result) {
     key.classList.add(result);
 }
 
+// =========================
+// Restore Saved Board
+// =========================
+
+function restoreBoard() {
+
+    submittedGuesses.forEach((guess, row) => {
+
+        const results = checkGuess(guess);
+
+        for (let col = 0; col < WORD_LENGTH; col++) {
+
+            const tile = document.getElementById(
+                `tile-${row}-${col}`
+            );
+
+            // Restore the letter
+            tile.textContent = guess[col].toUpperCase();
+
+            // Restore the tile color
+            tile.classList.add(results[col]);
+
+            // Restore the keyboard color
+            updateKeyboard(guess[col], results[col]);
+        }
+    });
+
+    // Restore any unfinished guess
+    updateBoard();
+
+    message.textContent =
+        `${MAX_GUESSES - currentRow} guesses remaining!`;
+}
 
 // =========================
 // Submit Guess
@@ -539,8 +726,9 @@ async function submitGuess() {
 
     // Wait for the final tile to finish fading
     await sleep(FADE_DURATION);
-
     isAnimating = false;
+    // Remember the submitted word
+    submittedGuesses.push(currentGuess);
 
     // Check if the player won
     if (currentGuess === randomWord) {
@@ -562,6 +750,7 @@ async function submitGuess() {
 
     message.textContent =
         `${MAX_GUESSES - currentRow} guesses remaining!`;
+    saveGame();
 }
 
 
@@ -578,14 +767,19 @@ async function endGame(won) {
     const guessesUsed = won
         ? currentRow + 1
         : MAX_GUESSES;
-        updateStatistics(won, guessesUsed);
     if (won) {
 
         resultIcon.textContent = "🎉";
         resultTitle.textContent = "Great job!";
         resultMessage.textContent = "You guessed the word!";
 
-        message.textContent = "Great job!";
+        if (guessesUsed <= 2) {
+            message.textContent = "Amazing!";
+        } else if (guessesUsed <= 4) {
+            message.textContent = "Great job!";
+        } else {
+            message.textContent = "Phew! ";
+        }
 
     } else {
 
@@ -595,13 +789,20 @@ async function endGame(won) {
 
         message.textContent = "Game over!";
     }
+    updateStatistics(won, guessesUsed);
 
+    // Mark the daily challenge as completed
+    if (gameMode === "daily") {
+
+        completeDailyChallenge();
+    }
+
+    clearSavedGame();
     // Display answer
     resultWord.textContent = randomWord.toUpperCase();
 
-    // Display number of guesses
-    resultGuesses.textContent =
-        `${guessesUsed}/${MAX_GUESSES}`;
+    // Display updated player statistics
+    displayStatistics("result-", won ? guessesUsed : null);
 
     // Display Japanese translation
     showMeaning();
@@ -612,15 +813,109 @@ async function endGame(won) {
     // Open the popup
     resultPopup.showModal();
 }
+function getSaveKey() {
 
+    return gameMode === "daily"
+        ? "wordleDailyGame"
+        : "wordleUnlimitedGame";
+}
+function saveGame() {
 
+    const savedGame = {
+        gameMode: gameMode,
+        date: dailyDate,
+        randomWord: randomWord,
+        submittedGuesses: submittedGuesses,
+        currentGuess: currentGuess,
+        currentRow: currentRow
+    };
+
+    localStorage.setItem(
+        getSaveKey(),
+        JSON.stringify(savedGame)
+    );
+}
+function loadGame() {
+
+    const savedGame = localStorage.getItem(getSaveKey());
+
+    if (savedGame === null) return false;
+
+    try {
+
+        const data = JSON.parse(savedGame);
+        // Make sure the saved game matches the current mode
+        if (data.gameMode !== gameMode) {
+
+            clearSavedGame();
+            return false;
+        }
+
+        // Do not restore an outdated daily challenge
+        if (
+            gameMode === "daily" &&
+            data.date !== dailyDate
+        ) {
+
+            clearSavedGame();
+            return false;
+        }
+        // Check that the saved game is still valid
+        if (
+            !wordleWords.includes(data.randomWord) ||
+            !Array.isArray(data.submittedGuesses) ||
+            !data.submittedGuesses.every(
+                guess => typeof guess === "string" &&
+                    /^[a-z]{5}$/.test(guess)
+            ) ||
+            data.submittedGuesses.length >= MAX_GUESSES ||
+            data.submittedGuesses.includes(data.randomWord) ||
+            typeof data.currentGuess !== "string" ||
+            !/^[a-z]{0,5}$/.test(data.currentGuess)
+        ) {
+            clearSavedGame();
+            return false;
+        }
+
+        // Restore game variables
+        randomWord = data.randomWord;
+        submittedGuesses = data.submittedGuesses;
+        currentGuess = data.currentGuess;
+        currentRow = submittedGuesses.length;
+
+        gameOver = false;
+        isAnimating = false;
+        message.textContent = "";
+        meaning.textContent = "";
+
+        // Recreate the game
+        createBoard();
+        createKeyboard();
+        restoreBoard();
+        updateModeDisplay();
+
+        return true;
+
+    } catch (error) {
+
+        console.error("Could not restore game:", error);
+
+        clearSavedGame();
+        return false;
+    }
+}
+function clearSavedGame() {
+
+    localStorage.removeItem(getSaveKey());
+
+}
 // =========================
 // Show Japanese Meaning
 // =========================
 
 function showMeaning() {
 
-    const matchingWords = vocabulary.filter(
+    const matchingWords = vocabulary1.filter(
         word => word.english.trim().toLowerCase() === randomWord
     );
 
@@ -646,32 +941,95 @@ function checkFirstVisit() {
 }
 
 function saveStatistics() {
+
     localStorage.setItem(
-        "wordleStatistics",
-        JSON.stringify(statistics)
+        "wordleDailyStatistics",
+        JSON.stringify(dailyStatistics)
+    );
+
+    localStorage.setItem(
+        "wordleUnlimitedStatistics",
+        JSON.stringify(unlimitedStatistics)
     );
 }
 function loadStatistics() {
 
-    const savedStatistics =
-        localStorage.getItem("wordleStatistics");
+    const savedDaily = localStorage.getItem(
+        "wordleDailyStatistics"
+    );
 
-    if (savedStatistics !== null) {
-        statistics = {
-            ...statistics,
-            ...JSON.parse(savedStatistics)
+    const savedUnlimited = localStorage.getItem(
+        "wordleUnlimitedStatistics"
+    );
+
+    const oldStatistics = localStorage.getItem(
+        "wordleStatistics"
+    );
+
+    if (savedDaily !== null) {
+
+        dailyStatistics = {
+            ...createEmptyStatistics(),
+            ...JSON.parse(savedDaily)
         };
     }
+
+    if (savedUnlimited !== null) {
+
+        unlimitedStatistics = {
+            ...createEmptyStatistics(),
+            ...JSON.parse(savedUnlimited)
+        };
+
+    } else if (oldStatistics !== null) {
+
+        // Preserve statistics from the previous version
+        unlimitedStatistics = {
+            ...createEmptyStatistics(),
+            ...JSON.parse(oldStatistics)
+        };
+    }
+
+    saveStatistics();
 }
 
 function updateStatistics(won, guessesUsed) {
+
+    const statistics = getStatistics();
+
+    // Prevent counting the same daily game twice
+    if (
+        gameMode === "daily" &&
+        statistics.lastPlayedDate === dailyDate
+    ) {
+        return;
+    }
 
     statistics.gamesPlayed++;
 
     if (won) {
 
         statistics.gamesWon++;
-        statistics.currentStreak++;
+
+        if (gameMode === "daily") {
+
+            const yesterday = getPreviousDate(dailyDate);
+
+            if (statistics.lastWinDate === yesterday) {
+
+                statistics.currentStreak++;
+
+            } else {
+
+                statistics.currentStreak = 1;
+            }
+
+            statistics.lastWinDate = dailyDate;
+
+        } else {
+
+            statistics.currentStreak++;
+        }
 
         statistics.bestStreak = Math.max(
             statistics.bestStreak,
@@ -684,10 +1042,162 @@ function updateStatistics(won, guessesUsed) {
 
         statistics.gamesLost++;
         statistics.currentStreak = 0;
+    }
 
+    if (gameMode === "daily") {
+
+        statistics.lastPlayedDate = dailyDate;
     }
 
     saveStatistics();
+}
+
+function checkDailyStreak() {
+
+    const today = getTodayDate();
+    const yesterday = getPreviousDate(today);
+
+    if (
+        dailyStatistics.lastWinDate !== today &&
+        dailyStatistics.lastWinDate !== yesterday
+    ) {
+
+        dailyStatistics.currentStreak = 0;
+
+        saveStatistics();
+    }
+}
+
+function completeDailyChallenge() {
+
+    localStorage.setItem(
+        "wordleDailyCompleted",
+        dailyDate
+    );
+}
+
+function hasCompletedDailyChallenge() {
+
+    return localStorage.getItem("wordleDailyCompleted")
+        === getTodayDate();
+}
+function getStatistics(mode = gameMode) {
+
+    return mode === "daily"
+        ? dailyStatistics
+        : unlimitedStatistics;
+}
+// =========================
+// Display Statistics
+// =========================
+
+function displayStatistics(
+    prefix = "",
+    highlightedGuess = null,
+    mode = gameMode
+) {
+
+    const statistics = getStatistics(mode);
+
+    const winRate = statistics.gamesPlayed > 0
+        ? Math.round(
+            (statistics.gamesWon / statistics.gamesPlayed) * 100
+        )
+        : 0;
+
+    document.getElementById(`${prefix}stats-played`)
+        .textContent = statistics.gamesPlayed;
+
+    document.getElementById(`${prefix}stats-win-rate`)
+        .textContent = `${winRate}%`;
+
+    document.getElementById(`${prefix}stats-streak`)
+        .textContent = statistics.currentStreak;
+
+    document.getElementById(`${prefix}stats-best-streak`)
+        .textContent = statistics.bestStreak;
+
+    createDistributionChart(
+        prefix,
+        highlightedGuess,
+        mode
+    );
+}
+function createDistributionChart(
+    prefix = "",
+    highlightedGuess = null,
+    mode = gameMode
+) {
+
+    const statistics = getStatistics(mode);
+
+    const container = document.getElementById(
+        `${prefix}guess-distribution`
+    );
+
+    container.innerHTML = "";
+
+    const maxWins = Math.max(
+        ...statistics.guessDistribution,
+        1
+    );
+
+    statistics.guessDistribution.forEach((count, index) => {
+
+        const row = document.createElement("div");
+        row.classList.add("distribution-row");
+
+        const label = document.createElement("span");
+        label.classList.add("distribution-label");
+        label.textContent = index + 1;
+
+        const track = document.createElement("div");
+        track.classList.add("distribution-track");
+
+        const bar = document.createElement("div");
+        bar.classList.add("distribution-bar");
+
+        const percentage = (count / maxWins) * 100;
+
+        bar.style.width = `${percentage}%`;
+        bar.textContent = count;
+
+        // Set bar colors
+        if (count === 0) {
+            bar.classList.add("empty");
+
+        } else if (prefix === "result-") {
+
+            if (index + 1 === highlightedGuess) {
+                bar.classList.add("highlight");
+            } else {
+                bar.classList.add("normal");
+            }
+        }
+
+        track.appendChild(bar);
+
+        row.appendChild(label);
+        row.appendChild(track);
+
+        container.appendChild(row);
+    });
+}
+function selectStatisticsMode(mode) {
+
+    checkDailyStreak();
+
+    statsDailyButton.classList.toggle(
+        "active",
+        mode === "daily"
+    );
+
+    statsUnlimitedButton.classList.toggle(
+        "active",
+        mode === "unlimited"
+    );
+
+    displayStatistics("", null, mode);
 }
 // =========================
 // Event Listeners
@@ -699,7 +1209,7 @@ helpDialog.addEventListener("close", () => {
 
 // Physical keyboard
 document.addEventListener("keydown", event => {
-    if (helpDialog.open) return;
+    if (helpDialog.open || statsDialog.open) return;
 
     if (gameOver || isAnimating || resultPopup.open) return;
 
@@ -719,7 +1229,7 @@ resultPopup.addEventListener("cancel", event => {
 });
 
 // Restart button
-restartButton.addEventListener("click", startGame);
+restartButton.addEventListener("click", playAgain);
 
 // Help button
 helpButton.addEventListener("click", () => {
@@ -733,27 +1243,65 @@ closeHelp.addEventListener("click", () => {
 closeHelpBottom.addEventListener("click", () => {
     helpDialog.close();
 });
+// Statistics Button
+statsButton.addEventListener("click", () => {
 
+    selectStatisticsMode(gameMode);
+
+    statsDialog.showModal();
+});
+
+closeStats.addEventListener("click", () => {
+    statsDialog.close();
+});
+
+closeStatsBottom.addEventListener("click", () => {
+    statsDialog.close();
+});
+statsDailyButton.addEventListener("click", () => {
+
+    selectStatisticsMode("daily");
+});
+
+statsUnlimitedButton.addEventListener("click", () => {
+
+    selectStatisticsMode("unlimited");
+});
 // =========================
 // Initialization
 // =========================
 
 async function initializeGame() {
+
     try {
+
         loadStatistics();
+        checkDailyStreak();
 
         await loadDictionary();
         await loadVocabulary();
 
+        // Determine which game mode to load
+        determineGameMode();
+
+        // Restore or create a game
+        if (!loadGame()) {
+
+            startGame();
+        }
+
         checkFirstVisit();
 
     } catch (error) {
+
         message.textContent = "Could not load game files.";
         console.error(error);
 
     } finally {
+
         loadingScreen.hidden = true;
     }
 }
+
 
 initializeGame();
